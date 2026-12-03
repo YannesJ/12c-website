@@ -13,3 +13,9 @@ exclude:
 
 keep_files:
   - assets
+
+# Anbieter-Token aus App Store Connect (App-Analyse > Kampagnen). Sobald er
+# gesetzt ist, bekommen alle App-Store-Links eine Kampagnenkennung pro Seite
+# (ct=web-<page_id>, Smart App Banner: ct=banner-<page_id>) und die
+# Datenschutzseiten den passenden Hinweis.
+app_store_pt: 129160677

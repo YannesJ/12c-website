@@ -88,6 +88,39 @@ description: "Tus datos se quedan en tu iPhone: sin servidores, sin cuentas, sin
         </section>
 
         <section>
+          <h2>Smart App Banner (iOS)</h2>
+          <p>
+            Este sitio usa la función nativa «Smart App Banner» de Apple (técnicamente mediante una
+            metaetiqueta HTML, sin script propio). Si visitas la página con Safari en un iPhone o
+            iPad, Safari solicita automáticamente a Apple metadatos de la App Store, como el icono,
+            el nombre y la valoración de 12 Challenges, para mostrar el banner, tanto si instalas la
+            app después como si no. Tu dispositivo transmite así tu dirección IP a Apple. No se
+            instalan cookies y nosotros no analizamos ni guardamos datos de uso del banner. Qué
+            cifras nos muestra Apple sobre las descargas se explica en el siguiente apartado.
+          </p>
+          <p>
+            El responsable de este tratamiento es Apple; encontrarás más detalles en la <a href="https://www.apple.com/legal/privacy/es/" target="_blank" rel="noopener">Política
+            de privacidad de Apple</a>. La base legal es el art. 6, apartado 1, letra f) del RGPD
+            (interés legítimo en facilitar a los usuarios de iOS la instalación de la app).
+          </p>
+        </section>
+
+        {% if site.app_store_pt %}
+        <section>
+          <h2>Enlaces a la App Store</h2>
+          <p>
+            Los enlaces a la App Store y el Smart App Banner de este sitio llevan una etiqueta de
+            campaña. Solo indica desde qué página llegó el clic, por ejemplo «web-winter-arc», y no
+            contiene ningún dato sobre ti. Con ella, Apple nos muestra en App Store Connect cifras
+            agregadas, como cuántas descargas llegaron a través de una página. Solo se cuentan las
+            personas que han aceptado en su dispositivo compartir datos de análisis con los
+            desarrolladores. Con estas cifras no podemos identificar a nadie. Este sitio no usa
+            cookies para ello y no guarda nada.
+          </p>
+        </section>
+        {% endif %}
+
+        <section>
           <h2>Google Search Console</h2>
           <p>
             Usamos Google Search Console (Google Ireland Limited, Gordon House, Barrow

@@ -1,5 +1,5 @@
 {% assign translations = site.data.pages[page.page_id] %}
-{% assign de_url = translations.de %}
+{% assign default_url = translations.en | default: translations.de %}
 <!doctype html>
 <html lang="{{ page.lang }}">
 <head>
@@ -9,18 +9,20 @@
   <meta name="description" content="{{ page.description }}" />
   {% if page.noindex %}
   <meta name="robots" content="noindex, follow" />
+  {% else %}
+  <meta name="robots" content="max-image-preview:large" />
   {% endif %}
   <link rel="canonical" href="{{ page.url | absolute_url }}" />
   {% for entry in translations %}
   <link rel="alternate" hreflang="{{ entry[0] }}" href="{{ entry[1] | absolute_url }}" />
   {% endfor %}
-  {% if de_url %}
-  <link rel="alternate" hreflang="x-default" href="{{ de_url | absolute_url }}" />
+  {% if default_url %}
+  <link rel="alternate" hreflang="x-default" href="{{ default_url | absolute_url }}" />
   {% endif %}
   <link rel="icon" href="{{ '/favicon.ico' | relative_url }}" sizes="48x48" />
   <link rel="icon" type="image/png" href="{{ '/assets/favicon-96.png' | relative_url }}" sizes="96x96" />
   <link rel="apple-touch-icon" href="{{ '/assets/apple-touch-icon.png' | relative_url }}" />
-  <meta name="apple-itunes-app" content="app-id=6790353238" />
+  <meta name="apple-itunes-app" content="app-id=6790353238{% if site.app_store_pt %}, affiliate-data=pt={{ site.app_store_pt }}&amp;ct=banner-{{ page.page_id }}{% endif %}" />
   <meta name="theme-color" content="#050505" />
   {% if page.og_title %}
   <meta property="og:type" content="website" />

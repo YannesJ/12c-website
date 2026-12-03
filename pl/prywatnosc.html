@@ -44,7 +44,7 @@ description: "Twoje dane zostają na twoim iPhonie: bez serwerów, bez kont, bez
             Jeśli włączysz synchronizację iCloud w ustawieniach aplikacji, dane twoich
             challenge’ów będą synchronizowane między twoimi urządzeniami przez twoją
             prywatną przestrzeń iCloud (CloudKit). Administratorem tego przetwarzania
-            jest Apple; my nie mamy dostępu do synchronizowanych danych. Szczegóły w <a href="https://www.apple.com/legal/privacy/es/" target="_blank" rel="noopener">Polityka prywatności</a> Apple.
+            jest Apple; my nie mamy dostępu do synchronizowanych danych. Szczegóły w <a href="https://www.apple.com/legal/privacy/pl/" target="_blank" rel="noopener">Polityka prywatności</a> Apple.
             Synchronizacja iCloud jest domyślnie wyłączona i całkowicie opcjonalna.
           </p>
           <h3>Zakupy w aplikacji</h3>
@@ -83,6 +83,40 @@ description: "Twoje dane zostają na twoim iPhonie: bez serwerów, bez kont, bez
             CDN-ów.
           </p>
         </section>
+
+        <section>
+          <h2>Smart App Banner (iOS)</h2>
+          <p>
+            Ta strona korzysta z natywnej funkcji Apple „Smart App Banner” (technicznie przez
+            znacznik meta HTML, bez własnego skryptu). Gdy otwierasz stronę w Safari na iPhonie lub
+            iPadzie, Safari automatycznie pobiera od Apple metadane z App Store, takie jak ikona,
+            nazwa i ocena 12 Challenges, aby wyświetlić baner, niezależnie od tego, czy potem
+            zainstalujesz aplikację. Twoje urządzenie przekazuje przy tym Apple twój adres IP. Nie
+            są ustawiane żadne pliki cookie, a my nie analizujemy ani nie zapisujemy danych o
+            korzystaniu z banera. Jakie liczby dotyczące pobrań pokazuje nam Apple, opisuje następna
+            sekcja.
+          </p>
+          <p>
+            Za to przetwarzanie odpowiada Apple. Szczegóły znajdziesz w <a href="https://www.apple.com/legal/privacy/pl/" target="_blank" rel="noopener">Zasadach ochrony
+            prywatności Apple</a>. Podstawą prawną jest art. 6 ust. 1 lit. f RODO (prawnie uzasadniony
+            interes w ułatwieniu użytkownikom iOS instalacji aplikacji).
+          </p>
+        </section>
+
+        {% if site.app_store_pt %}
+        <section>
+          <h2>Linki do App Store</h2>
+          <p>
+            Linki do App Store i Smart App Banner na tej stronie zawierają oznaczenie kampanii. Mówi
+            ono tylko, z której podstrony pochodzi kliknięcie, na przykład „web-winter-arc”, i nie
+            zawiera żadnych informacji o tobie. Na tej podstawie Apple pokazuje nam w App Store
+            Connect zbiorcze liczby, na przykład ile pobrań przyszło z danej podstrony. Liczone są
+            tylko osoby, które na swoim urządzeniu zgodziły się udostępniać dane analityczne twórcom
+            aplikacji. Na podstawie tych liczb nie możemy nikogo zidentyfikować. Ta strona nie używa
+            do tego plików cookie i niczego nie zapisuje.
+          </p>
+        </section>
+        {% endif %}
 
         <section>
           <h2>Google Search Console</h2>

@@ -92,7 +92,7 @@ description: "Os teus dados ficam no teu iPhone: sem servidores, sem contas, sem
             metadados da App Store, como ícone, nome e classificação do 12 Challenges, para
             apresentar o banner, independentemente de instalares a app depois ou não. Nesse
             processo, o teu dispositivo transmite o teu endereço IP à Apple. Não são definidos
-            cookies nem são avaliados ou guardados dados de utilização por nós.
+            cookies nem são avaliados ou guardados dados de utilização por nós. Os números que a Apple nos mostra sobre transferências estão descritos na secção seguinte.
           </p>
           <p>
             O responsável por este processamento é a Apple; mais detalhes na
@@ -101,6 +101,21 @@ description: "Os teus dados ficam no teu iPhone: sem servidores, sem contas, sem
             facilitar aos utilizadores de iOS a instalação da app).
           </p>
         </section>
+
+        {% if site.app_store_pt %}
+        <section>
+          <h2>Ligações para a App Store</h2>
+          <p>
+            As ligações para a App Store e o Smart App Banner deste site têm uma etiqueta de
+            campanha. Indica apenas de que página veio o clique, por exemplo «web-winter-arc», e não
+            contém nenhum dado sobre ti. A partir dela, a Apple mostra-nos no App Store Connect
+            números agregados, como quantas transferências vieram de uma página. Só contam as
+            pessoas que aceitaram no seu dispositivo partilhar dados de análise com os
+            programadores. Com estes números não conseguimos identificar ninguém. Este site não usa
+            cookies para isso e não guarda nada.
+          </p>
+        </section>
+        {% endif %}
 
         <section>
           <h2>Google Search Console</h2>

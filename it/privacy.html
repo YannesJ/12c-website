@@ -45,7 +45,7 @@ description: "I tuoi dati restano sul tuo iPhone: nessun server, nessun account,
             tue challenge vengono sincronizzati fra i tuoi dispositivi tramite il tuo
             spazio iCloud privato (CloudKit). Il titolare di questo trattamento è Apple;
             noi non abbiamo accesso ai dati sincronizzati. Maggiori dettagli
-            nell’ <a href="https://www.apple.com/legal/privacy/es/" target="_blank" rel="noopener">Informativa sulla privacy</a> di Apple.
+            nell’ <a href="https://www.apple.com/legal/privacy/it/" target="_blank" rel="noopener">Informativa sulla privacy</a> di Apple.
             La sincronizzazione iCloud è disattivata per impostazione predefinita ed è
             del tutto facoltativa.
           </p>
@@ -87,6 +87,40 @@ description: "I tuoi dati restano sul tuo iPhone: nessun server, nessun account,
             terzi.
           </p>
         </section>
+
+        <section>
+          <h2>Smart App Banner (iOS)</h2>
+          <p>
+            Questo sito utilizza la funzione nativa “Smart App Banner” di Apple (tecnicamente
+            tramite un meta tag HTML, senza script propri). Se visiti la pagina con Safari su un
+            iPhone o iPad, Safari richiede automaticamente ad Apple i metadati dell’App Store, come
+            icona, nome e valutazione di 12 Challenges, per mostrare il banner, indipendentemente
+            dal fatto che tu installi poi l’app. In questo modo il tuo dispositivo trasmette il tuo
+            indirizzo IP ad Apple. Non vengono impostati cookie e non analizziamo né salviamo dati
+            di utilizzo del banner. Quali dati Apple ci mostra sui download è spiegato nella sezione
+            successiva.
+          </p>
+          <p>
+            Il titolare di questo trattamento è Apple; trovi i dettagli nella <a href="https://www.apple.com/legal/privacy/it/" target="_blank" rel="noopener">Politica sulla
+            privacy di Apple</a>. La base giuridica è l’art. 6, par. 1, lett. f) del GDPR (legittimo
+            interesse a facilitare l’installazione dell’app agli utenti iOS).
+          </p>
+        </section>
+
+        {% if site.app_store_pt %}
+        <section>
+          <h2>Link all'App Store</h2>
+          <p>
+            I link all'App Store e lo Smart App Banner di questo sito contengono un'etichetta di
+            campagna. Indica solo da quale pagina proviene il clic, per esempio “web-winter-arc”, e
+            non contiene alcun dato su di te. In App Store Connect Apple ci mostra poi dati
+            aggregati, ad esempio quanti download sono arrivati da una pagina. Vengono conteggiate
+            solo le persone che sul proprio dispositivo hanno accettato di condividere i dati di
+            analisi con gli sviluppatori. Da questi dati non possiamo risalire a nessuno. Questo
+            sito non usa cookie a questo scopo e non salva nulla.
+          </p>
+        </section>
+        {% endif %}
 
         <section>
           <h2>Google Search Console</h2>

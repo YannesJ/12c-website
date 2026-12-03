@@ -44,7 +44,7 @@ description: "12 Challenges iPhone uygulamasının gizlilik politikası: veriler
             Uygulama ayarlarından iCloud eşitlemesini açarsan challenge verilerin, kendi
             özel iCloud alanın (CloudKit) üzerinden cihazların arasında eşitlenir. Bu
             işlemin sorumlusu Apple’dır; eşitlenen verilere bizim erişimimiz yoktur.
-            Ayrıntılar Apple’ın <a href="https://www.apple.com/legal/privacy/es/" target="_blank" rel="noopener">Gizlilik Politikası</a> belgesinde.
+            Ayrıntılar Apple’ın <a href="https://www.apple.com/legal/privacy/tr/" target="_blank" rel="noopener">Gizlilik Politikası</a> belgesinde.
             iCloud eşitlemesi varsayılan olarak kapalıdır ve tamamen isteğe bağlıdır.
           </p>
           <h3>Uygulama içi satın alımlar</h3>
@@ -82,6 +82,40 @@ description: "12 Challenges iPhone uygulamasının gizlilik politikası: veriler
             yüklenmiyor.
           </p>
         </section>
+
+        <section>
+          <h2>Smart App Banner (iOS)</h2>
+          <p>
+            Bu web sitesi, Apple’ın yerleşik “Smart App Banner” özelliğini kullanır (teknik olarak
+            bir HTML meta etiketiyle, kendi betiğimiz olmadan). Sayfayı bir iPhone veya iPad’de
+            Safari ile açtığında Safari, banner’ı göstermek için 12 Challenges’ın simgesi, adı ve
+            puanı gibi App Store bilgilerini otomatik olarak Apple’dan ister. Uygulamayı sonra
+            yükleyip yüklememen fark etmez. Bu sırada cihazın IP adresini Apple’a iletir. Çerez
+            kullanılmaz ve banner’a ait kullanım verilerini biz değerlendirmez ya da saklamayız.
+            Apple’ın indirmeler hakkında bize hangi rakamları gösterdiği bir sonraki bölümde
+            açıklanır.
+          </p>
+          <p>
+            Bu işlemden Apple sorumludur. Ayrıntılar için Apple’ın <a href="https://www.apple.com/legal/privacy/tr/" target="_blank" rel="noopener">Gizlilik Politikası</a>’na
+            bakabilirsin. Hukuki dayanak GDPR m. 6/1-f’dir (iOS kullanıcılarının uygulamayı
+            yüklemesini kolaylaştırma konusundaki meşru menfaat).
+          </p>
+        </section>
+
+        {% if site.app_store_pt %}
+        <section>
+          <h2>App Store bağlantıları</h2>
+          <p>
+            Bu web sitesindeki App Store bağlantıları ve Smart App Banner bir kampanya etiketi
+            içerir. Bu etiket yalnızca tıklamanın hangi sayfadan geldiğini belirtir, örneğin “web-
+            winter-arc”, ve seninle ilgili hiçbir bilgi içermez. Apple bu etikete dayanarak App
+            Store Connect'te bize toplu rakamlar gösterir, örneğin bir sayfa üzerinden kaç indirme
+            geldiğini. Yalnızca cihazlarında analiz verilerini uygulama geliştiricileriyle
+            paylaşmayı kabul etmiş kişiler sayılır. Bu rakamlardan kimseyi tanıyamayız. Bu web
+            sitesi bunun için çerez kullanmaz ve hiçbir şey kaydetmez.
+          </p>
+        </section>
+        {% endif %}
 
         <section>
           <h2>Google Search Console</h2>

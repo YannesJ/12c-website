@@ -90,6 +90,40 @@ description: "Tes données restent sur ton iPhone : pas de serveurs, pas de comp
         </section>
 
         <section>
+          <h2>Smart App Banner (iOS)</h2>
+          <p>
+            Ce site utilise la fonction native « Smart App Banner » d'Apple (techniquement via une
+            balise meta HTML, sans script propre). Si tu consultes la page avec Safari sur un iPhone
+            ou un iPad, Safari demande automatiquement à Apple des métadonnées de l'App Store, comme
+            l'icône, le nom et la note de 12 Challenges, pour afficher la bannière, que tu installes
+            l'appli ensuite ou non. Ton appareil transmet alors ton adresse IP à Apple. Aucun cookie
+            n'est déposé et nous n'analysons ni n'enregistrons aucune donnée d'utilisation de la
+            bannière. Les chiffres qu'Apple nous montre sur les téléchargements sont décrits dans la
+            section suivante.
+          </p>
+          <p>
+            Apple est responsable de ce traitement ; plus de détails dans la <a href="https://www.apple.com/legal/privacy/fr-ww/" target="_blank" rel="noopener">Politique de
+            confidentialité d'Apple</a>. La base légale est l'art. 6, paragraphe 1, point f) du RGPD
+            (intérêt légitime à faciliter l'installation de l'appli pour les utilisateurs d'iOS).
+          </p>
+        </section>
+
+        {% if site.app_store_pt %}
+        <section>
+          <h2>Liens vers l'App Store</h2>
+          <p>
+            Les liens vers l'App Store et le Smart App Banner de ce site portent un identifiant de
+            campagne. Il indique seulement de quelle page vient le clic, par exemple « web-winter-
+            arc », et ne contient aucune information sur toi. À partir de là, Apple nous montre dans
+            App Store Connect des chiffres agrégés, par exemple combien de téléchargements sont
+            venus d'une page. Seules les personnes qui ont accepté sur leur appareil de partager
+            leurs données d'analyse avec les développeurs sont comptées. Ces chiffres ne permettent
+            d'identifier personne. Ce site ne dépose aucun cookie pour cela et n'enregistre rien.
+          </p>
+        </section>
+        {% endif %}
+
+        <section>
           <h2>Google Search Console</h2>
           <p>
             Nous utilisons Google Search Console (Google Ireland Limited, Gordon House,
