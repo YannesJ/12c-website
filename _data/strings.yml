@@ -14,6 +14,11 @@ de:
   support: Support
   snake: Snake
   trademark: "Apple, das Apple-Logo und App Store sind Marken der Apple Inc."
+  footer_about: "12 Challenges ist die iPhone-App für Monats-Challenges. Du nimmst dir eine Gewohnheit pro Monat vor und hakst sie einmal am Tag ab. Kostenlos, ohne Konto und ohne Werbung."
+  footer_discover: "Entdecken"
+  footer_legal: "Rechtliches"
+  footer_no_cookies: "Keine Cookies"
+  footer_slogan: "Jeder Tag bringt dich weiter."
 
 en:
   language_name: English
@@ -29,6 +34,11 @@ en:
   support: Support
   snake: Snake
   trademark: "Apple, the Apple logo, and App Store are trademarks of Apple Inc."
+  footer_about: "12 Challenges is the iPhone app for monthly challenges. Pick one habit a month and check it off once a day. Free, no account, no ads."
+  footer_discover: "Explore"
+  footer_legal: "Legal"
+  footer_no_cookies: "No cookies"
+  footer_slogan: "Every day moves you forward."
 
 es:
   language_name: Español
@@ -44,6 +54,11 @@ es:
   support: Soporte
   snake: Snake
   trademark: "Apple, el logotipo de Apple y App Store son marcas de Apple Inc."
+  footer_about: "12 Challenges es la app para iPhone de challenges mensuales. Eliges un hábito al mes y lo marcas una vez al día. Gratis, sin cuenta y sin anuncios."
+  footer_discover: "Descubrir"
+  footer_legal: "Legal"
+  footer_no_cookies: "Sin cookies"
+  footer_slogan: "Cada día te lleva más lejos."
 
 fr:
   language_name: Français
@@ -59,6 +74,11 @@ fr:
   support: Assistance
   snake: Snake
   trademark: "Apple, le logo Apple et App Store sont des marques d'Apple Inc."
+  footer_about: "12 Challenges est l'appli iPhone des challenges mensuels. Tu choisis une habitude par mois et tu la coches une fois par jour. Gratuite, sans compte et sans pub."
+  footer_discover: "Découvrir"
+  footer_legal: "Informations légales"
+  footer_no_cookies: "Sans cookies"
+  footer_slogan: "Chaque jour te fait avancer."
 
 pt:
   language_name: Português
@@ -74,6 +94,11 @@ pt:
   support: Support
   snake: Snake
   trademark: "A Apple, o logótipo da Apple e a App Store são marcas da Apple Inc."
+  footer_about: "O 12 Challenges é a app para iPhone de challenges mensais. Escolhes um hábito por mês e marcas uma vez por dia. Grátis, sem conta e sem anúncios."
+  footer_discover: "Descobrir"
+  footer_legal: "Informação legal"
+  footer_no_cookies: "Sem cookies"
+  footer_slogan: "Cada dia leva-te mais longe."
 
 it:
   language_name: Italiano
@@ -89,6 +114,11 @@ it:
   support: Assistenza
   snake: Snake
   trademark: "Apple, il logo Apple e App Store sono marchi di Apple Inc."
+  footer_about: "12 Challenges è l’app per iPhone delle challenge mensili. Scegli un’abitudine al mese e la spunti una volta al giorno. Gratis, senza account e senza pubblicità."
+  footer_discover: "Scopri"
+  footer_legal: "Informazioni legali"
+  footer_no_cookies: "Nessun cookie"
+  footer_slogan: "Ogni giorno ti porta avanti."
 
 tr:
   language_name: Türkçe
@@ -104,6 +134,11 @@ tr:
   support: Destek
   snake: Snake
   trademark: "Apple, Apple logosu ve App Store, Apple Inc. şirketinin ticari markalarıdır."
+  footer_about: "12 Challenges, aylık challenge’lar için bir iPhone uygulaması. Her ay bir alışkanlık seçer ve onu günde bir kez işaretlersin. Ücretsiz, hesapsız ve reklamsız."
+  footer_discover: "Keşfet"
+  footer_legal: "Yasal"
+  footer_no_cookies: "Çerez yok"
+  footer_slogan: "Her gün seni ileri taşır."
 
 pl:
   language_name: Polski
@@ -119,6 +154,11 @@ pl:
   support: Pomoc
   snake: Snake
   trademark: "Apple, logo Apple i App Store są znakami towarowymi Apple Inc."
+  footer_about: "12 Challenges to aplikacja na iPhone’a do miesięcznych challenge’y. Wybierasz jeden nawyk na miesiąc i odhaczasz go raz dziennie. Za darmo, bez konta i bez reklam."
+  footer_discover: "Odkrywaj"
+  footer_legal: "Informacje prawne"
+  footer_no_cookies: "Bez plików cookie"
+  footer_slogan: "Każdy dzień cię przybliża."
 
 el:
   language_name: Ελληνικά
@@ -134,3 +174,8 @@ el:
   support: Υποστήριξη
   snake: Snake
   trademark: "Η Apple, το λογότυπο Apple και το App Store είναι εμπορικά σήματα της Apple Inc."
+  footer_about: "Το 12 Challenges είναι η εφαρμογή iPhone για μηνιαία challenges. Διαλέγεις μία συνήθεια τον μήνα και την τσεκάρεις μία φορά τη μέρα. Δωρεάν, χωρίς λογαριασμό και χωρίς διαφημίσεις."
+  footer_discover: "Ανακάλυψε"
+  footer_legal: "Νομικά"
+  footer_no_cookies: "Χωρίς cookies"
+  footer_slogan: "Κάθε μέρα σε πάει πιο μπροστά."

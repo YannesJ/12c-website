@@ -1768,6 +1768,12 @@ p {
   margin: 0 auto var(--space-2xl);
 }
 
+/* Endet die Seite mit dem CTA, bringt er seinen Abstand zum Footer selbst mit.
+   Sonst addieren sich sein Innenabstand und der von main zu fast 250px Leere. */
+main:has(.cta-final) {
+  padding-bottom: 0;
+}
+
 .cta-final h2 {
   font-size: clamp(1.875rem, 5vw, 3rem);
 }
@@ -1945,26 +1951,53 @@ p {
 
 footer.site {
   border-top: 1px solid var(--border);
-  padding: var(--space-2xl) 0;
+  padding: var(--space-xl) 0 24px;
   color: var(--text-secondary);
   font-size: var(--fs-md);
 }
 
-footer.site .container {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 12px 28px;
-  align-items: center;
-  justify-content: space-between;
+footer.site .footer-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1.2fr) minmax(0, 0.6fr);
+  gap: 28px 48px;
 }
 
-footer.site nav {
+footer.site .footer-about p {
+  margin-top: 12px;
+  max-width: 40ch;
+  line-height: 1.5;
+}
+
+footer.site .footer-col {
   display: flex;
-  gap: 22px;
-  flex-wrap: wrap;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
   font-family: var(--font-mono);
   font-size: var(--fs-sm);
   letter-spacing: 0.03em;
+}
+
+/* Acht Links untereinander machen den Footer hoeher als den letzten CTA.
+   Zwei Spalten halbieren das, die Ueberschrift spannt ueber beide. */
+footer.site .footer-col-discover {
+  display: grid;
+  grid-template-columns: repeat(2, max-content);
+  gap: 8px 32px;
+  align-content: start;
+}
+
+footer.site .footer-col-discover .footer-heading {
+  grid-column: 1 / -1;
+}
+
+footer.site .footer-heading {
+  font-family: var(--font-mono);
+  font-size: var(--fs-xs);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-display);
+  margin-bottom: 2px;
 }
 
 footer.site a {
@@ -1973,6 +2006,57 @@ footer.site a {
 
 footer.site a:hover {
   color: var(--text-display);
+}
+
+footer.site .brand {
+  color: var(--text-display);
+}
+
+footer.site .footer-bottom {
+  margin-top: 28px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border);
+  font-family: var(--font-mono);
+  letter-spacing: 0.02em;
+}
+
+footer.site .footer-line {
+  font-size: var(--fs-xs);
+}
+
+footer.site .footer-line span {
+  white-space: nowrap;
+}
+
+footer.site .footer-bottom .trademark-note {
+  margin-top: 6px;
+}
+
+@media (max-width: 720px) {
+  footer.site .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  /* Rechtliches als eine Zeile statt einer weiteren Spalte. */
+  footer.site .footer-col-legal {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 8px 20px;
+  }
+
+  footer.site .footer-col-legal .footer-heading {
+    flex-basis: 100%;
+  }
+
+  footer.site .footer-about p {
+    font-size: var(--fs-sm);
+  }
+
+  /* Am Seitenende sollen CTA-Button und Footer gemeinsam auf den Bildschirm passen. */
+  .cta-final {
+    padding-bottom: var(--space-2xl);
+  }
 }
 
 .trademark-note {
