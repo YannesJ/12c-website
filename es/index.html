@@ -61,6 +61,7 @@ og_locale: es_ES
               </svg>
             </button>
           </div>
+          <p class="social-proof">{{ site.data.strings[page.lang].social_proof }}</p>
         </div>
         <!--
           App-Screenshots: 874x1900 px, WebP, Dark Mode.
@@ -364,12 +365,12 @@ og_locale: es_ES
         </div>
         <div class="faq">
           <details>
-            <summary>¿Cómo se tratan mis datos?</summary>
-            <p>Tus datos se guardan por defecto en tu dispositivo. Si activas la sincronización opcional con iCloud, se sincronizan entre tus dispositivos a través de tu cuenta de iCloud. No tenemos servidores propios y no necesitas crear una cuenta con nosotros. Sin tracking ni anuncios. Más detalles en la <a href="/es/privacidad.html">Política de privacidad</a>.</p>
-          </details>
-          <details>
             <summary>¿Cuánto cuesta 12 Challenges?</summary>
             <p>Las funciones básicas son gratis para siempre: seguimiento completo, sincronización con iCloud y el widget de pantalla de inicio, sin suscripción, sin anuncios, sin cuenta. Una mejora Pro opcional y de pago único desbloquea la app de Apple Watch, las estadísticas y el archivo completo.</p>
+          </details>
+          <details>
+            <summary>¿Cómo se tratan mis datos?</summary>
+            <p>Tus datos se guardan por defecto en tu dispositivo. Si activas la sincronización opcional con iCloud, se sincronizan entre tus dispositivos a través de tu cuenta de iCloud. No tenemos servidores propios y no necesitas crear una cuenta con nosotros. Sin tracking ni anuncios. Más detalles en la <a href="/es/privacidad.html">Política de privacidad</a>.</p>
           </details>
           <details>
             <summary>¿Se acaba mi challenge si fallo un día?</summary>
@@ -414,6 +415,7 @@ og_locale: es_ES
             </svg>
           </button>
         </div>
+        <p class="social-proof">{{ site.data.strings[page.lang].social_proof }}</p>
       </div>
       <div class="floating-cta">
         <a class="appstore-badge" href="{% include appstore-url.html %}">

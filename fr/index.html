@@ -61,6 +61,7 @@ og_locale: fr_FR
               </svg>
             </button>
           </div>
+          <p class="social-proof">{{ site.data.strings[page.lang].social_proof }}</p>
         </div>
         <!--
           App-Screenshots: 874x1900 px, WebP, Dark Mode.
@@ -364,12 +365,12 @@ og_locale: fr_FR
         </div>
         <div class="faq">
           <details>
-            <summary>Comment mes données sont-elles traitées ?</summary>
-            <p>Tes données restent par défaut sur ton appareil. Si tu actives la synchronisation iCloud en option, elles sont synchronisées entre tes appareils via ton compte iCloud. Nous n’avons pas de serveurs propres et tu n’as pas besoin de créer un compte chez nous. Pas de tracking ni de pub. Les détails figurent dans la <a href="/fr/confidentialite.html">politique de confidentialité</a>.</p>
-          </details>
-          <details>
             <summary>Combien coûte 12 Challenges ?</summary>
             <p>Les fonctions de base sont gratuites pour toujours : suivi complet, synchronisation iCloud et widget d'écran d'accueil, sans abonnement, sans pub, sans compte. Une mise à niveau Pro optionnelle, en achat unique, débloque l'appli Apple Watch, les statistiques et les archives complètes.</p>
+          </details>
+          <details>
+            <summary>Comment mes données sont-elles traitées ?</summary>
+            <p>Tes données restent par défaut sur ton appareil. Si tu actives la synchronisation iCloud en option, elles sont synchronisées entre tes appareils via ton compte iCloud. Nous n’avons pas de serveurs propres et tu n’as pas besoin de créer un compte chez nous. Pas de tracking ni de pub. Les détails figurent dans la <a href="/fr/confidentialite.html">politique de confidentialité</a>.</p>
           </details>
           <details>
             <summary>Mon challenge est-il terminé après un jour manqué ?</summary>
@@ -414,6 +415,7 @@ og_locale: fr_FR
             </svg>
           </button>
         </div>
+        <p class="social-proof">{{ site.data.strings[page.lang].social_proof }}</p>
       </div>
       <div class="floating-cta">
         <a class="appstore-badge" href="{% include appstore-url.html %}">

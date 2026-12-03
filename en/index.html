@@ -61,6 +61,7 @@ og_locale: en_US
               </svg>
             </button>
           </div>
+          <p class="social-proof">{{ site.data.strings[page.lang].social_proof }}</p>
         </div>
         <!--
           App-Screenshots: 874x1900 px, WebP, Dark Mode.
@@ -364,12 +365,12 @@ og_locale: en_US
         </div>
         <div class="faq">
           <details>
-            <summary>How is my data handled?</summary>
-            <p>Your data stays locally on your device by default. If you enable optional iCloud sync, it is synced between your devices through your iCloud account. We do not operate our own servers, and you do not need an account with us. No tracking, no ads. For details, see the <a href="/en/privacy.html">Privacy Policy</a>.</p>
-          </details>
-          <details>
             <summary>What does 12 Challenges cost?</summary>
             <p>The core features are free forever: creating and checking off challenges, iCloud sync and the home screen widget. No subscription, no ads, no account. An optional, one-time Pro upgrade unlocks the Apple Watch app, statistics, and the full archive.</p>
+          </details>
+          <details>
+            <summary>How is my data handled?</summary>
+            <p>Your data stays locally on your device by default. If you enable optional iCloud sync, it is synced between your devices through your iCloud account. We do not operate our own servers, and you do not need an account with us. No tracking, no ads. For details, see the <a href="/en/privacy.html">Privacy Policy</a>.</p>
           </details>
           <details>
             <summary>Is my challenge over after a missed day?</summary>
@@ -414,6 +415,7 @@ og_locale: en_US
             </svg>
           </button>
         </div>
+        <p class="social-proof">{{ site.data.strings[page.lang].social_proof }}</p>
       </div>
       <div class="floating-cta">
         <a class="appstore-badge" href="{% include appstore-url.html %}">

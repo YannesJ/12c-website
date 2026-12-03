@@ -19,6 +19,9 @@ de:
   footer_legal: "Rechtliches"
   footer_no_cookies: "Keine Cookies"
   footer_slogan: "Jeder Tag bringt dich weiter."
+  # Zahl der Länder mit Downloads (App Store Connect, seit Launch). Bei einer
+  # neuen Schwelle in allen 9 Sprachen anpassen (EN und TR schreiben 30+).
+  social_proof: "Geladen in +30 Ländern"
 
 en:
   language_name: English
@@ -39,6 +42,7 @@ en:
   footer_legal: "Legal"
   footer_no_cookies: "No cookies"
   footer_slogan: "Every day moves you forward."
+  social_proof: "Downloaded in 30+ countries"
 
 es:
   language_name: Español
@@ -59,6 +63,7 @@ es:
   footer_legal: "Legal"
   footer_no_cookies: "Sin cookies"
   footer_slogan: "Cada día te lleva más lejos."
+  social_proof: "Descargada en +30 países"
 
 fr:
   language_name: Français
@@ -79,6 +84,7 @@ fr:
   footer_legal: "Informations légales"
   footer_no_cookies: "Sans cookies"
   footer_slogan: "Chaque jour te fait avancer."
+  social_proof: "Téléchargée dans +30 pays"
 
 pt:
   language_name: Português
@@ -99,6 +105,7 @@ pt:
   footer_legal: "Informação legal"
   footer_no_cookies: "Sem cookies"
   footer_slogan: "Cada dia leva-te mais longe."
+  social_proof: "Descarregada em +30 países"
 
 it:
   language_name: Italiano
@@ -119,6 +126,7 @@ it:
   footer_legal: "Informazioni legali"
   footer_no_cookies: "Nessun cookie"
   footer_slogan: "Ogni giorno ti porta avanti."
+  social_proof: "Scaricata in +30 paesi"
 
 tr:
   language_name: Türkçe
@@ -139,6 +147,7 @@ tr:
   footer_legal: "Yasal"
   footer_no_cookies: "Çerez yok"
   footer_slogan: "Her gün seni ileri taşır."
+  social_proof: "30+ ülkede indirildi"
 
 pl:
   language_name: Polski
@@ -159,6 +168,7 @@ pl:
   footer_legal: "Informacje prawne"
   footer_no_cookies: "Bez plików cookie"
   footer_slogan: "Każdy dzień cię przybliża."
+  social_proof: "Pobrana w +30 krajach"
 
 el:
   language_name: Ελληνικά
@@ -179,3 +189,4 @@ el:
   footer_legal: "Νομικά"
   footer_no_cookies: "Χωρίς cookies"
   footer_slogan: "Κάθε μέρα σε πάει πιο μπροστά."
+  social_proof: "Λήψεις σε +30 χώρες"

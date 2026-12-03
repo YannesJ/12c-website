@@ -61,6 +61,7 @@ og_locale: tr_TR
               </svg>
             </button>
           </div>
+          <p class="social-proof">{{ site.data.strings[page.lang].social_proof }}</p>
         </div>
         <!--
           App-Screenshots: 874x1900 px, WebP, Dark Mode.
@@ -364,12 +365,12 @@ og_locale: tr_TR
         </div>
         <div class="faq">
           <details>
-            <summary>Verilerim nasıl işleniyor?</summary>
-            <p>Verilerin varsayılan olarak cihazında saklanır. İsteğe bağlı iCloud eşzamanlamasını etkinleştirirsen, verilerin iCloud hesabın üzerinden cihazların arasında eşzamanlanır. Kendi sunucularımız yok ve bizde bir hesap açmana gerek yok. Takip yok, reklam yok. Ayrıntılar <a href="/tr/gizlilik.html">Gizlilik Politikası</a>’nda.</p>
-          </details>
-          <details>
             <summary>12 Challenges ne kadar?</summary>
             <p>Temel özellikler kalıcı olarak ücretsiz: challenge oluşturma ve işaretleme, iCloud eşitlemesi ve ana ekran widget’ı. Abonelik yok, reklam yok, hesap yok. Daha fazlasını isteyen Pro’yu tek seferlik satın alır; Apple Watch uygulaması, istatistikler ve tam arşiv de gelir.</p>
+          </details>
+          <details>
+            <summary>Verilerim nasıl işleniyor?</summary>
+            <p>Verilerin varsayılan olarak cihazında saklanır. İsteğe bağlı iCloud eşzamanlamasını etkinleştirirsen, verilerin iCloud hesabın üzerinden cihazların arasında eşzamanlanır. Kendi sunucularımız yok ve bizde bir hesap açmana gerek yok. Takip yok, reklam yok. Ayrıntılar <a href="/tr/gizlilik.html">Gizlilik Politikası</a>’nda.</p>
           </details>
           <details>
             <summary>Bir günü kaçırırsam challenge biter mi?</summary>
@@ -414,6 +415,7 @@ og_locale: tr_TR
             </svg>
           </button>
         </div>
+        <p class="social-proof">{{ site.data.strings[page.lang].social_proof }}</p>
       </div>
       <div class="floating-cta">
         <a class="appstore-badge" href="{% include appstore-url.html %}">

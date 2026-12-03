@@ -446,6 +446,16 @@ p {
   flex-wrap: wrap;
 }
 
+/* Kleine Zeile unter dem App-Store-Button: Länder mit Downloads. */
+.social-proof {
+  margin-top: 14px;
+  font-family: var(--font-mono);
+  font-size: var(--fs-xs);
+  letter-spacing: 0.03em;
+  color: var(--text-secondary);
+  text-wrap: balance;
+}
+
 /* Offizielles Apple-Badge (assets/appstore-badge.svg, unverändert von developer.apple.com):
    kein eigener Hintergrund/Rahmen/Schatten, nur Freiraum drumherum gemäß Apple-Guidelines. */
 .appstore-badge {
@@ -1732,9 +1742,20 @@ p {
 
 .cta-final {
   position: relative;
+  isolation: isolate;
   padding: var(--space-4xl) 0;
   text-align: center;
   border-top: 1px solid var(--border);
+}
+
+/* Punktraster mit Nebel-Maske als eigene Ebene: Die Maske lag früher auf dem
+   ganzen Block und dunkelte Überschrift, App-Store-Button und Text mit ab. */
+.cta-final::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
   background-image: radial-gradient(circle, var(--border) 1px, transparent 1px);
   background-size: 24px 24px;
   -webkit-mask-image: radial-gradient(ellipse 60% 100% at 50% 50%, #000 0%, transparent 80%);
@@ -1747,7 +1768,7 @@ p {
    schmaler Rand blendet noch aus) statt komplett zu entfernen, der Nebel-Look
    bleibt auf breiteren Screens wie gehabt. */
 @media (max-width: 480px) {
-  .cta-final {
+  .cta-final::before {
     -webkit-mask-image: radial-gradient(ellipse 100% 100% at 50% 50%, #000 0%, #000 85%, transparent 100%);
     mask-image: radial-gradient(ellipse 100% 100% at 50% 50%, #000 0%, #000 85%, transparent 100%);
   }
@@ -1785,6 +1806,12 @@ main:has(.cta-final) {
 
 .cta-final .badge-cta {
   justify-content: center;
+}
+
+/* .cta-final p setzt Breite und Abstand für den Absatztext, nicht für diese Zeile. */
+.cta-final .social-proof {
+  max-width: none;
+  margin: 14px auto 0;
 }
 
 .template-card .example {

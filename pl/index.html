@@ -61,6 +61,7 @@ og_locale: pl_PL
               </svg>
             </button>
           </div>
+          <p class="social-proof">{{ site.data.strings[page.lang].social_proof }}</p>
         </div>
         <!--
           App-Screenshots: 874x1900 px, WebP, Dark Mode.
@@ -364,12 +365,12 @@ og_locale: pl_PL
         </div>
         <div class="faq">
           <details>
-            <summary>Jak przetwarzane są moje dane?</summary>
-            <p>Twoje dane są domyślnie przechowywane lokalnie na twoim urządzeniu. Jeśli włączysz opcjonalną synchronizację iCloud, będą synchronizowane między twoimi urządzeniami za pośrednictwem twojego konta iCloud. Nie mamy własnych serwerów i nie musisz zakładać u nas konta. Bez śledzenia i reklam. Szczegóły znajdziesz w <a href="/pl/prywatnosc.html">Polityce prywatności</a>.</p>
-          </details>
-          <details>
             <summary>Ile kosztuje 12 Challenges?</summary>
             <p>Podstawowe funkcje zostają darmowe na zawsze: zakładanie i odhaczanie challenge’ów, synchronizacja iCloud i widżet na ekran początkowy. Bez abonamentu, bez reklam, bez konta. Kto chce więcej, kupuje jednorazowo ulepszenie Pro i dostaje aplikację na Apple Watch, statystyki oraz pełne archiwum.</p>
+          </details>
+          <details>
+            <summary>Jak przetwarzane są moje dane?</summary>
+            <p>Twoje dane są domyślnie przechowywane lokalnie na twoim urządzeniu. Jeśli włączysz opcjonalną synchronizację iCloud, będą synchronizowane między twoimi urządzeniami za pośrednictwem twojego konta iCloud. Nie mamy własnych serwerów i nie musisz zakładać u nas konta. Bez śledzenia i reklam. Szczegóły znajdziesz w <a href="/pl/prywatnosc.html">Polityce prywatności</a>.</p>
           </details>
           <details>
             <summary>Czy mój challenge kończy się po opuszczonym dniu?</summary>
@@ -414,6 +415,7 @@ og_locale: pl_PL
             </svg>
           </button>
         </div>
+        <p class="social-proof">{{ site.data.strings[page.lang].social_proof }}</p>
       </div>
       <div class="floating-cta">
         <a class="appstore-badge" href="{% include appstore-url.html %}">
