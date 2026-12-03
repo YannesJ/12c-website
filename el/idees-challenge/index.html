@@ -162,6 +162,8 @@ og_locale: el_GR
             <img src="/assets/appstore-badge.svg" alt="Κατέβασε το 12 Challenges από το App Store" />
           </a>
         </div>
+        {% assign gen = site.data.challenge_generator[page.lang] %}
+        <p class="ideas-generator-hint">{{ gen.hint }} <a href="{{ site.data.pages['challenge-generator'][page.lang] | relative_url }}">{{ gen.hint_link }} →</a></p>
         <nav class="idea-nav" aria-label="Κατηγορίες">
           <a href="#athlisi" style="--cat:#FF3B30">Άθληση</a>
           <a href="#ygeia" style="--cat:#30B0C7">Υγεία</a>

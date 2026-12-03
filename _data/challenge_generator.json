@@ -1,0 +1,704 @@
+{
+  "de": {
+    "title": "Challenge-Generator: zufällige Idee für 30 Tage",
+    "description": "Keine Idee für deine nächste Challenge? Der Generator zieht eine aus unserer Ideen-Bibliothek, auf Wunsch nach Kategorie. Kostenlos, ohne Anmeldung.",
+    "h1": "Challenge-Generator: Deine nächste Challenge per Zufall",
+    "name": "Challenge-Generator",
+    "eyebrow": "Challenge-Generator",
+    "lede": "Ein Klick, eine Idee. Ob daraus deine Challenge für die nächsten 30 Tage wird, entscheidest du.",
+    "roll": "Challenge ziehen",
+    "again": "Noch mal ziehen",
+    "filter_label": "Aus welcher Kategorie?",
+    "all": "Alle",
+    "placeholder": "Hier erscheint gleich deine Challenge.",
+    "start": "Mit dieser Challenge starten",
+    "error": "Die Ideen lassen sich gerade nicht laden. Du findest sie alle in der Ideen-Bibliothek.",
+    "noscript": "Der Generator braucht JavaScript. Alle Ideen findest du auch in der Ideen-Bibliothek.",
+    "count": "{n} Ideen im Topf",
+    "how_heading": "So funktioniert der Generator",
+    "steps": [
+      "Wähl eine Kategorie oder lass alles offen.",
+      "Drück auf „Challenge ziehen“. Der Generator mischt kurz und bleibt bei einer Idee stehen.",
+      "Passt sie, wird sie deine Challenge für die nächsten 30 Tage. Passt sie nicht, ziehst du einfach noch mal."
+    ],
+    "why_heading": "Warum Zufall beim Anfangen hilft",
+    "why": [
+      "Die Liste der guten Vorsätze ist meistens lang. Genau das macht den Start schwer: Wer zwischen zwanzig Möglichkeiten abwägt, fängt oft mit keiner an.",
+      "Der Generator nimmt dir das Abwägen ab. Du musst nur noch Ja oder Nein sagen. Und wenn du beim dritten Ziehen merkst, dass du dir heimlich eine bestimmte Kategorie wünschst, weißt du schon, was du eigentlich willst."
+    ],
+    "tips_heading": "Aus der Idee wird eine Challenge",
+    "tips": [
+      [
+        "Mach sie messbar",
+        "„Mehr lesen“ ist kein Ziel. „10 Seiten gelesen“ schon. Am Abend muss klar sein, ob du es geschafft hast."
+      ],
+      [
+        "Leg die Latte niedrig",
+        "Die Challenge muss auch an deinem vollsten Tag machbar sein. Steigern kannst du im nächsten Monat."
+      ],
+      [
+        "Rechne mit einem schlechten Tag",
+        "In der App gilt eine Challenge als geschafft, wenn du 26 von 30 Tagen abhakst. Ein schlechter Tag wirft dich also nicht raus."
+      ],
+      [
+        "Eine pro Monat",
+        "Zwei neue Gewohnheiten auf einmal sind deutlich schwerer als eine. Zieh die nächste lieber im nächsten Monat."
+      ]
+    ],
+    "faq_heading": "Fragen zum Challenge-Generator",
+    "faq": [
+      [
+        "Woher kommen die Ideen?",
+        "Aus unserer Ideen-Bibliothek, mit Challenges von Sport über Finanzen bis Kreativität. Dieselben Vorlagen findest du auch in der App."
+      ],
+      [
+        "Kann ich nur Sport-Challenges ziehen?",
+        "Ja. Wähl unter dem Knopf eine Kategorie aus, dann zieht der Generator nur aus dieser."
+      ],
+      [
+        "Was, wenn mir keine Idee gefällt?",
+        "Dann zieh noch mal, so oft du willst. Oder stöber direkt in der Ideen-Bibliothek, dort steht zu jeder Idee eine kurze Begründung."
+      ],
+      [
+        "Speichert der Generator etwas über mich?",
+        "Nein. Die Idee wird in deinem Browser gezogen. Es gibt keine Cookies, und über dich wird nichts gespeichert."
+      ],
+      [
+        "Wie halte ich 30 Tage durch?",
+        "Mit einem Haken pro Tag. In 12 Challenges legst du die Idee als Challenge an und hakst sie jeden Abend ab. Die App zeigt dir, wie weit du schon bist."
+      ]
+    ],
+    "final_heading": "Idee gefunden? Jetzt kommt das Dranbleiben.",
+    "final_body": "12 Challenges macht aus deiner Idee 30 Tage zum Abhaken: einmal am Tag antippen, fertig. Kostenlos starten, ohne Werbung, ohne Account.",
+    "hint": "Keine Lust zu stöbern? Der Challenge-Generator zieht dir eine Idee per Zufall.",
+    "hint_link": "Zum Challenge-Generator",
+    "footer": "Challenge-Generator",
+    "breadcrumb_label": "Brotkrümelnavigation",
+    "live_label": "Gezogene Challenge",
+    "published": "2026-12-03"
+  },
+  "en": {
+    "title": "Challenge Generator: a random idea for 30 days",
+    "description": "Stuck on your next challenge? The generator draws one from our idea library, by category if you like. Free, no sign-up.",
+    "h1": "Challenge generator: your next challenge, picked at random",
+    "name": "Challenge generator",
+    "eyebrow": "Challenge generator",
+    "lede": "One click, one idea. Whether it becomes your challenge for the next 30 days is up to you.",
+    "roll": "Draw a challenge",
+    "again": "Draw again",
+    "filter_label": "Which category?",
+    "all": "All",
+    "placeholder": "Your challenge will show up here.",
+    "start": "Start this challenge",
+    "error": "The ideas can't be loaded right now. You'll find all of them in the idea library.",
+    "noscript": "The generator needs JavaScript. You'll also find every idea in the idea library.",
+    "count": "{n} ideas in the hat",
+    "how_heading": "How the generator works",
+    "steps": [
+      "Pick a category, or leave it open.",
+      "Hit “Draw a challenge”. The generator shuffles for a moment and stops on one idea.",
+      "If it fits, it becomes your challenge for the next 30 days. If not, just draw again."
+    ],
+    "why_heading": "Why chance helps you get started",
+    "why": [
+      "The list of good intentions is usually long. That's exactly what makes starting hard: weigh twenty options and you often end up starting none.",
+      "The generator does the weighing for you. All that's left is yes or no. And if on the third draw you notice you're secretly hoping for a certain category, you already know what you really want."
+    ],
+    "tips_heading": "Turning the idea into a challenge",
+    "tips": [
+      [
+        "Make it measurable",
+        "“Read more” isn't a goal. “Read 10 pages” is. By evening, it should be clear whether you did it."
+      ],
+      [
+        "Set the bar low",
+        "The challenge has to work on your busiest day too. You can raise it next month."
+      ],
+      [
+        "Allow for a bad day",
+        "In the app, a challenge counts as done when you check off 26 of 30 days. One rough day won't knock you out."
+      ],
+      [
+        "One per month",
+        "Two new habits at once are a lot harder than one. Save the next draw for next month."
+      ]
+    ],
+    "faq_heading": "Questions about the challenge generator",
+    "faq": [
+      [
+        "Where do the ideas come from?",
+        "From our idea library, with challenges from sport to finance to creativity. You'll find the same templates in the app."
+      ],
+      [
+        "Can I draw only sports challenges?",
+        "Yes. Pick a category below the button and the generator only draws from that one."
+      ],
+      [
+        "What if I don't like any of the ideas?",
+        "Draw again, as often as you like. Or browse the idea library, where every idea comes with a short reason why it works."
+      ],
+      [
+        "Does the generator store anything about me?",
+        "No. The idea is drawn in your browser. There are no cookies, and nothing about you is stored."
+      ],
+      [
+        "How do I stick with it for 30 days?",
+        "With one check a day. In 12 Challenges you set up the idea as a challenge and check it off every evening. The app shows you how far you've come."
+      ]
+    ],
+    "final_heading": "Found your idea? Now comes sticking with it.",
+    "final_body": "12 Challenges turns your idea into 30 days to check off: one tap a day, done. Start for free, no ads, no account.",
+    "hint": "Don't feel like browsing? The challenge generator picks an idea for you at random.",
+    "hint_link": "Open the challenge generator",
+    "footer": "Challenge generator",
+    "breadcrumb_label": "Breadcrumb",
+    "live_label": "Drawn challenge",
+    "published": "2026-12-03"
+  },
+  "es": {
+    "title": "Generador de challenges: una idea al azar para 30 días",
+    "description": "¿Sin idea para tu próximo challenge? El generador saca una de nuestra biblioteca de ideas, por categoría si quieres. Gratis y sin registro.",
+    "h1": "Generador de challenges: tu próximo challenge, al azar",
+    "name": "Generador de challenges",
+    "eyebrow": "Generador de challenges",
+    "lede": "Un clic, una idea. Tú decides si se convierte en tu challenge para los próximos 30 días.",
+    "roll": "Sacar un challenge",
+    "again": "Sacar otro",
+    "filter_label": "¿De qué categoría?",
+    "all": "Todas",
+    "placeholder": "Aquí aparecerá tu challenge.",
+    "start": "Empezar este challenge",
+    "error": "Ahora mismo no se pueden cargar las ideas. Las encontrarás todas en la biblioteca de ideas.",
+    "noscript": "El generador necesita JavaScript. También encontrarás todas las ideas en la biblioteca de ideas.",
+    "count": "{n} ideas en juego",
+    "how_heading": "Cómo funciona el generador",
+    "steps": [
+      "Elige una categoría o déjalo abierto.",
+      "Pulsa «Sacar un challenge». El generador baraja un momento y se detiene en una idea.",
+      "Si te convence, será tu challenge para los próximos 30 días. Si no, saca otro."
+    ],
+    "why_heading": "Por qué el azar ayuda a empezar",
+    "why": [
+      "La lista de buenos propósitos suele ser larga. Justo eso hace difícil empezar: quien sopesa veinte opciones a menudo no empieza ninguna.",
+      "El generador te ahorra esa decisión. Solo tienes que decir sí o no. Y si a la tercera notas que en secreto esperas cierta categoría, ya sabes lo que de verdad quieres."
+    ],
+    "tips_heading": "De la idea al challenge",
+    "tips": [
+      [
+        "Hazlo medible",
+        "«Leer más» no es un objetivo. «Leer 10 páginas», sí. Por la noche tiene que estar claro si lo has hecho."
+      ],
+      [
+        "Pon el listón bajo",
+        "El challenge tiene que ser posible también en tu día más lleno. Ya subirás el nivel el mes que viene."
+      ],
+      [
+        "Cuenta con un mal día",
+        "En la app, un challenge se da por cumplido si marcas 26 de 30 días. Un mal día no te saca del juego."
+      ],
+      [
+        "Uno al mes",
+        "Dos hábitos nuevos a la vez cuestan mucho más que uno. Saca el siguiente el mes que viene."
+      ]
+    ],
+    "faq_heading": "Preguntas sobre el generador de challenges",
+    "faq": [
+      [
+        "¿De dónde salen las ideas?",
+        "De nuestra biblioteca de ideas, con challenges del deporte a las finanzas o la creatividad. Las mismas plantillas están en la app."
+      ],
+      [
+        "¿Puedo sacar solo challenges de deporte?",
+        "Sí. Elige una categoría debajo del botón y el generador solo sacará de esa."
+      ],
+      [
+        "¿Y si no me gusta ninguna idea?",
+        "Saca otra, tantas veces como quieras. O echa un vistazo a la biblioteca de ideas, donde cada idea viene con una breve explicación."
+      ],
+      [
+        "¿Guarda el generador algo sobre mí?",
+        "No. La idea se saca en tu navegador. No hay cookies y no se guarda nada sobre ti."
+      ],
+      [
+        "¿Cómo aguanto los 30 días?",
+        "Con una marca al día. En 12 Challenges creas la idea como challenge y la marcas cada noche. La app te muestra cuánto llevas."
+      ]
+    ],
+    "final_heading": "¿Ya tienes tu idea? Ahora toca no soltarla.",
+    "final_body": "12 Challenges convierte tu idea en 30 días para marcar: un toque al día y listo. Empieza gratis, sin anuncios y sin cuenta.",
+    "hint": "¿No te apetece buscar? El generador de challenges te saca una idea al azar.",
+    "hint_link": "Ir al generador de challenges",
+    "footer": "Generador de challenges",
+    "breadcrumb_label": "Ruta de navegación",
+    "live_label": "Challenge elegido",
+    "published": "2026-12-03"
+  },
+  "fr": {
+    "title": "Générateur de challenges : une idée au hasard pour 30 jours",
+    "description": "En panne d'idée pour ton prochain challenge ? Le générateur en tire une de notre bibliothèque d'idées, par catégorie si tu veux. Gratuit, sans inscription.",
+    "h1": "Générateur de challenges : ton prochain challenge, tiré au hasard",
+    "name": "Générateur de challenges",
+    "eyebrow": "Générateur de challenges",
+    "lede": "Un clic, une idée. C'est toi qui décides si elle devient ton challenge pour les 30 prochains jours.",
+    "roll": "Tirer un challenge",
+    "again": "Tirer à nouveau",
+    "filter_label": "Quelle catégorie ?",
+    "all": "Toutes",
+    "placeholder": "Ton challenge va s'afficher ici.",
+    "start": "Lancer ce challenge",
+    "error": "Les idées ne peuvent pas être chargées pour l'instant. Tu les retrouves toutes dans la bibliothèque d'idées.",
+    "noscript": "Le générateur a besoin de JavaScript. Tu retrouves aussi toutes les idées dans la bibliothèque d'idées.",
+    "count": "{n} idées dans le chapeau",
+    "how_heading": "Comment fonctionne le générateur",
+    "steps": [
+      "Choisis une catégorie, ou laisse tout ouvert.",
+      "Appuie sur « Tirer un challenge ». Le générateur mélange un instant et s'arrête sur une idée.",
+      "Si elle te plaît, elle devient ton challenge pour les 30 prochains jours. Sinon, tire à nouveau."
+    ],
+    "why_heading": "Pourquoi le hasard aide à se lancer",
+    "why": [
+      "La liste des bonnes résolutions est souvent longue. C'est justement ce qui rend le départ difficile : à force de peser vingt options, on n'en commence souvent aucune.",
+      "Le générateur fait ce tri à ta place. Tu n'as plus qu'à dire oui ou non. Et si, au troisième tirage, tu remarques que tu espères en secret une certaine catégorie, tu sais déjà ce que tu veux vraiment."
+    ],
+    "tips_heading": "De l'idée au challenge",
+    "tips": [
+      [
+        "Rends-le mesurable",
+        "« Lire plus » n'est pas un objectif. « Lire 10 pages », si. Le soir, tu dois savoir clairement si c'est fait."
+      ],
+      [
+        "Place la barre bas",
+        "Le challenge doit rester faisable même pendant ta journée la plus chargée. Tu pourras monter d'un cran le mois suivant."
+      ],
+      [
+        "Prévois un jour sans",
+        "Dans l'appli, un challenge est réussi quand tu coches 26 jours sur 30. Une mauvaise journée ne te fait donc pas tout perdre."
+      ],
+      [
+        "Un par mois",
+        "Deux nouvelles habitudes à la fois, c'est bien plus dur qu'une seule. Garde le prochain tirage pour le mois suivant."
+      ]
+    ],
+    "faq_heading": "Questions sur le générateur de challenges",
+    "faq": [
+      [
+        "D'où viennent les idées ?",
+        "De notre bibliothèque d'idées, avec des challenges allant du sport aux finances en passant par la créativité. Tu retrouves les mêmes modèles dans l'appli."
+      ],
+      [
+        "Puis-je tirer seulement des challenges sportifs ?",
+        "Oui. Choisis une catégorie sous le bouton, et le générateur ne tire que dans celle-ci."
+      ],
+      [
+        "Et si aucune idée ne me plaît ?",
+        "Tire à nouveau, autant de fois que tu veux. Ou parcours la bibliothèque d'idées, où chaque idée est accompagnée d'une courte explication."
+      ],
+      [
+        "Le générateur enregistre-t-il quelque chose sur moi ?",
+        "Non. L'idée est tirée dans ton navigateur. Il n'y a pas de cookies, et rien sur toi n'est enregistré."
+      ],
+      [
+        "Comment tenir 30 jours ?",
+        "Avec une coche par jour. Dans 12 Challenges, tu crées l'idée comme challenge et tu la coches chaque soir. L'appli te montre où tu en es."
+      ]
+    ],
+    "final_heading": "Tu as ton idée ? Reste à t'y tenir.",
+    "final_body": "12 Challenges transforme ton idée en 30 jours à cocher : un geste par jour, c'est tout. Commence gratuitement, sans pub, sans compte.",
+    "hint": "Pas envie de chercher ? Le générateur de challenges te tire une idée au hasard.",
+    "hint_link": "Ouvrir le générateur de challenges",
+    "footer": "Générateur de challenges",
+    "breadcrumb_label": "Fil d’Ariane",
+    "live_label": "Challenge tiré",
+    "published": "2026-12-03"
+  },
+  "pt": {
+    "title": "Gerador de challenges: uma ideia ao acaso para 30 dias",
+    "description": "Sem ideias para o teu próximo challenge? O gerador tira uma da nossa biblioteca de ideias, por categoria se quiseres. Grátis e sem registo.",
+    "h1": "Gerador de challenges: o teu próximo challenge, ao acaso",
+    "name": "Gerador de challenges",
+    "eyebrow": "Gerador de challenges",
+    "lede": "Um clique, uma ideia. Tu decides se ela passa a ser o teu challenge para os próximos 30 dias.",
+    "roll": "Tirar um challenge",
+    "again": "Tirar outra vez",
+    "filter_label": "De que categoria?",
+    "all": "Todas",
+    "placeholder": "O teu challenge vai aparecer aqui.",
+    "start": "Começar este challenge",
+    "error": "Neste momento não é possível carregar as ideias. Encontras todas na biblioteca de ideias.",
+    "noscript": "O gerador precisa de JavaScript. Também encontras todas as ideias na biblioteca de ideias.",
+    "count": "{n} ideias em jogo",
+    "how_heading": "Como funciona o gerador",
+    "steps": [
+      "Escolhe uma categoria ou deixa tudo em aberto.",
+      "Carrega em «Tirar um challenge». O gerador baralha por um instante e para numa ideia.",
+      "Se te servir, passa a ser o teu challenge para os próximos 30 dias. Se não, tira outra."
+    ],
+    "why_heading": "Porque é que o acaso ajuda a começar",
+    "why": [
+      "A lista de boas intenções costuma ser longa. É precisamente isso que torna difícil começar: quem pesa vinte opções muitas vezes não começa nenhuma.",
+      "O gerador poupa-te essa ponderação. Só tens de dizer sim ou não. E se à terceira tentativa reparares que, no fundo, estás à espera de uma certa categoria, já sabes o que realmente queres."
+    ],
+    "tips_heading": "Da ideia ao challenge",
+    "tips": [
+      [
+        "Torna-o mensurável",
+        "«Ler mais» não é um objetivo. «Ler 10 páginas» é. À noite tens de saber se o fizeste."
+      ],
+      [
+        "Põe a fasquia baixa",
+        "O challenge tem de ser possível também no teu dia mais cheio. No mês seguinte podes subir o nível."
+      ],
+      [
+        "Conta com um dia mau",
+        "Na app, um challenge conta como cumprido quando marcas 26 de 30 dias. Um dia mau não te tira do jogo."
+      ],
+      [
+        "Um por mês",
+        "Dois hábitos novos ao mesmo tempo custam muito mais do que um. Guarda o próximo para o mês que vem."
+      ]
+    ],
+    "faq_heading": "Perguntas sobre o gerador de challenges",
+    "faq": [
+      [
+        "De onde vêm as ideias?",
+        "Da nossa biblioteca de ideias, com challenges do desporto às finanças e à criatividade. Os mesmos modelos estão também na app."
+      ],
+      [
+        "Posso tirar só challenges de desporto?",
+        "Sim. Escolhe uma categoria abaixo do botão e o gerador só tira dessa."
+      ],
+      [
+        "E se nenhuma ideia me agradar?",
+        "Tira outra, quantas vezes quiseres. Ou explora a biblioteca de ideias, onde cada ideia vem com uma breve explicação."
+      ],
+      [
+        "O gerador guarda alguma coisa sobre mim?",
+        "Não. A ideia é tirada no teu navegador. Não há cookies e nada sobre ti é guardado."
+      ],
+      [
+        "Como aguento os 30 dias?",
+        "Com uma marca por dia. No 12 Challenges crias a ideia como challenge e marcas todas as noites. A app mostra-te quanto já avançaste."
+      ]
+    ],
+    "final_heading": "Já tens a tua ideia? Agora é não desistir.",
+    "final_body": "O 12 Challenges transforma a tua ideia em 30 dias para marcar: um toque por dia e pronto. Começa grátis, sem anúncios e sem conta.",
+    "hint": "Não te apetece procurar? O gerador de challenges tira-te uma ideia ao acaso.",
+    "hint_link": "Abrir o gerador de challenges",
+    "footer": "Gerador de challenges",
+    "breadcrumb_label": "Percurso de navegação",
+    "live_label": "Challenge tirado",
+    "published": "2026-12-03"
+  },
+  "it": {
+    "title": "Generatore di challenge: un’idea a caso per 30 giorni",
+    "description": "Nessuna idea per la tua prossima challenge? Il generatore ne estrae una dalla nostra raccolta di idee, anche per categoria. Gratis e senza registrazione.",
+    "h1": "Generatore di challenge: la tua prossima challenge, estratta a caso",
+    "name": "Generatore di challenge",
+    "eyebrow": "Generatore di challenge",
+    "lede": "Un clic, un’idea. Sei tu a decidere se diventa la tua challenge per i prossimi 30 giorni.",
+    "roll": "Estrai una challenge",
+    "again": "Estrai di nuovo",
+    "filter_label": "Quale categoria?",
+    "all": "Tutte",
+    "placeholder": "Qui comparirà la tua challenge.",
+    "start": "Inizia questa challenge",
+    "error": "Al momento non è possibile caricare le idee. Le trovi tutte nella raccolta di idee.",
+    "noscript": "Il generatore ha bisogno di JavaScript. Trovi tutte le idee anche nella raccolta di idee.",
+    "count": "{n} idee nel cappello",
+    "how_heading": "Come funziona il generatore",
+    "steps": [
+      "Scegli una categoria o lascia tutto aperto.",
+      "Premi “Estrai una challenge”. Il generatore mescola per un attimo e si ferma su un’idea.",
+      "Se ti convince, diventa la tua challenge per i prossimi 30 giorni. Altrimenti, estrai di nuovo."
+    ],
+    "why_heading": "Perché il caso aiuta a iniziare",
+    "why": [
+      "La lista dei buoni propositi di solito è lunga. Ed è proprio questo a rendere difficile l’inizio: chi soppesa venti opzioni spesso non ne inizia nessuna.",
+      "Il generatore ti toglie questa scelta. Devi solo dire sì o no. E se alla terza estrazione ti accorgi che in fondo speri in una certa categoria, sai già cosa vuoi davvero."
+    ],
+    "tips_heading": "Dall’idea alla challenge",
+    "tips": [
+      [
+        "Rendila misurabile",
+        "“Leggere di più” non è un obiettivo. “Leggere 10 pagine” sì. La sera deve essere chiaro se ce l’hai fatta."
+      ],
+      [
+        "Tieni l’asticella bassa",
+        "La challenge deve essere fattibile anche nella tua giornata più piena. Il mese dopo puoi alzare il livello."
+      ],
+      [
+        "Metti in conto una giornata storta",
+        "Nell’app una challenge è riuscita quando spunti 26 giorni su 30. Una giornata no non ti fa perdere tutto."
+      ],
+      [
+        "Una al mese",
+        "Due nuove abitudini insieme sono molto più difficili di una. Tieni la prossima estrazione per il mese che viene."
+      ]
+    ],
+    "faq_heading": "Domande sul generatore di challenge",
+    "faq": [
+      [
+        "Da dove arrivano le idee?",
+        "Dalla nostra raccolta di idee, con challenge dallo sport alle finanze fino alla creatività. Trovi gli stessi modelli anche nell’app."
+      ],
+      [
+        "Posso estrarre solo challenge sportive?",
+        "Sì. Scegli una categoria sotto il pulsante e il generatore estrarrà solo da quella."
+      ],
+      [
+        "E se nessuna idea mi piace?",
+        "Estrai di nuovo, tutte le volte che vuoi. Oppure sfoglia la raccolta di idee, dove ogni idea ha una breve spiegazione."
+      ],
+      [
+        "Il generatore salva qualcosa su di me?",
+        "No. L’idea viene estratta nel tuo browser. Non ci sono cookie e non viene salvato nulla su di te."
+      ],
+      [
+        "Come tengo duro per 30 giorni?",
+        "Con una spunta al giorno. In 12 Challenges crei la challenge a partire dall’idea e la spunti ogni sera. L’app ti mostra a che punto sei."
+      ]
+    ],
+    "final_heading": "Trovata l’idea? Ora si tratta di non mollare.",
+    "final_body": "12 Challenges trasforma la tua idea in 30 giorni da spuntare: un tocco al giorno e via. Inizia gratis, senza pubblicità e senza account.",
+    "hint": "Non hai voglia di cercare? Il generatore di challenge ti estrae un’idea a caso.",
+    "hint_link": "Apri il generatore di challenge",
+    "footer": "Generatore di challenge",
+    "breadcrumb_label": "Percorso di navigazione",
+    "live_label": "Challenge estratta",
+    "published": "2026-12-03"
+  },
+  "tr": {
+    "title": "Challenge üretici: 30 gün için rastgele bir fikir",
+    "description": "Bir sonraki challenge’ın için fikrin mi yok? Üretici fikir kütüphanemizden birini çeker, istersen kategoriye göre. Ücretsiz, kayıt gerekmez.",
+    "h1": "Challenge üretici: Bir sonraki challenge’ın rastgele seçilsin",
+    "name": "Challenge üretici",
+    "eyebrow": "Challenge üretici",
+    "lede": "Bir tık, bir fikir. Önümüzdeki 30 günün challenge’ı olup olmayacağına sen karar verirsin.",
+    "roll": "Challenge çek",
+    "again": "Tekrar çek",
+    "filter_label": "Hangi kategori?",
+    "all": "Tümü",
+    "placeholder": "Challenge’ın burada görünecek.",
+    "start": "Bu challenge’a başla",
+    "error": "Fikirler şu anda yüklenemiyor. Hepsini fikir kütüphanesinde bulabilirsin.",
+    "noscript": "Üretici JavaScript gerektirir. Tüm fikirleri fikir kütüphanesinde de bulabilirsin.",
+    "count": "Torbada {n} fikir",
+    "how_heading": "Üretici nasıl çalışır?",
+    "steps": [
+      "Bir kategori seç ya da hepsini açık bırak.",
+      "“Challenge çek” düğmesine bas. Üretici kısa bir süre karıştırır ve bir fikirde durur.",
+      "Sana uyuyorsa önümüzdeki 30 günün challenge’ı bu olur. Uymuyorsa tekrar çek."
+    ],
+    "why_heading": "Başlarken şans neden işe yarar?",
+    "why": [
+      "İyi niyetler listesi genelde uzundur. Başlamayı zorlaştıran da tam olarak budur: Yirmi seçeneği tartan biri çoğu zaman hiçbirine başlamaz.",
+      "Üretici bu tartma işini senin yerine yapar. Sana sadece evet ya da hayır demek kalır. Üçüncü çekişte gizlice belirli bir kategoriyi beklediğini fark edersen, aslında ne istediğini de anlamış olursun."
+    ],
+    "tips_heading": "Fikirden challenge’a",
+    "tips": [
+      [
+        "Ölçülebilir yap",
+        "“Daha çok oku” bir hedef değildir. “10 sayfa oku” öyledir. Akşam olduğunda yapıp yapmadığın net olmalı."
+      ],
+      [
+        "Çıtayı düşük tut",
+        "Challenge en yoğun gününde bile yapılabilir olmalı. Zorluğu bir sonraki ay artırabilirsin."
+      ],
+      [
+        "Kötü bir günü hesaba kat",
+        "Uygulamada 30 günün 26’sını işaretlediğinde challenge başarılmış sayılır. Kötü bir gün seni oyundan atmaz."
+      ],
+      [
+        "Ayda bir tane",
+        "Aynı anda iki yeni alışkanlık, bir taneden çok daha zordur. Bir sonrakini gelecek ay çek."
+      ]
+    ],
+    "faq_heading": "Challenge üretici hakkında sorular",
+    "faq": [
+      [
+        "Fikirler nereden geliyor?",
+        "Fikir kütüphanemizden: spordan finansa ve yaratıcılığa kadar challenge’lar. Aynı şablonları uygulamada da bulursun."
+      ],
+      [
+        "Sadece spor challenge’ları çekebilir miyim?",
+        "Evet. Düğmenin altından bir kategori seç, üretici yalnızca o kategoriden çeker."
+      ],
+      [
+        "Hiçbir fikri beğenmezsem ne olur?",
+        "İstediğin kadar tekrar çek. Ya da her fikrin kısa bir açıklamayla yer aldığı fikir kütüphanesine göz at."
+      ],
+      [
+        "Üretici benimle ilgili bir şey kaydediyor mu?",
+        "Hayır. Fikir tarayıcında çekilir. Çerez yoktur ve seninle ilgili hiçbir şey kaydedilmez."
+      ],
+      [
+        "30 gün boyunca nasıl devam ederim?",
+        "Günde bir işaretle. 12 Challenges’ta fikri challenge olarak oluşturur ve her akşam işaretlersin. Uygulama ne kadar ilerlediğini gösterir."
+      ]
+    ],
+    "final_heading": "Fikrini buldun mu? Şimdi sıra devam etmekte.",
+    "final_body": "12 Challenges fikrini işaretlenecek 30 güne dönüştürür: günde bir dokunuş, o kadar. Ücretsiz başla, reklamsız ve hesapsız.",
+    "hint": "Göz atmaya üşeniyor musun? Challenge üretici sana rastgele bir fikir çeker.",
+    "hint_link": "Challenge üreticiyi aç",
+    "footer": "Challenge üretici",
+    "breadcrumb_label": "Gezinti yolu",
+    "live_label": "Çekilen challenge",
+    "published": "2026-12-03"
+  },
+  "pl": {
+    "title": "Generator challenge’y: losowy pomysł na 30 dni",
+    "description": "Brak pomysłu na kolejny challenge? Generator losuje jeden z naszej biblioteki pomysłów, także z wybranej kategorii. Za darmo, bez rejestracji.",
+    "h1": "Generator challenge’y: twój następny challenge, wylosowany",
+    "name": "Generator challenge’y",
+    "eyebrow": "Generator challenge’y",
+    "lede": "Jedno kliknięcie, jeden pomysł. To ty decydujesz, czy zostanie twoim challenge’em na najbliższe 30 dni.",
+    "roll": "Losuj challenge",
+    "again": "Losuj ponownie",
+    "filter_label": "Z jakiej kategorii?",
+    "all": "Wszystkie",
+    "placeholder": "Tutaj pojawi się twój challenge.",
+    "start": "Zacznij ten challenge",
+    "error": "Nie udało się teraz wczytać pomysłów. Wszystkie znajdziesz w bibliotece pomysłów.",
+    "noscript": "Generator wymaga JavaScriptu. Wszystkie pomysły znajdziesz też w bibliotece pomysłów.",
+    "count": "{n} pomysłów w puli",
+    "how_heading": "Jak działa generator",
+    "steps": [
+      "Wybierz kategorię albo zostaw wszystkie.",
+      "Naciśnij „Losuj challenge”. Generator przez chwilę miesza i zatrzymuje się na jednym pomyśle.",
+      "Jeśli pasuje, zostaje twoim challenge’em na najbliższe 30 dni. Jeśli nie, po prostu losuj jeszcze raz."
+    ],
+    "why_heading": "Dlaczego los pomaga zacząć",
+    "why": [
+      "Lista dobrych postanowień jest zwykle długa. I właśnie to utrudnia start: kto waży dwadzieścia opcji, często nie zaczyna żadnej.",
+      "Generator zdejmuje z ciebie to ważenie. Musisz tylko powiedzieć tak albo nie. A jeśli przy trzecim losowaniu zauważysz, że po cichu liczysz na konkretną kategorię, to już wiesz, czego naprawdę chcesz."
+    ],
+    "tips_heading": "Od pomysłu do challenge’u",
+    "tips": [
+      [
+        "Zrób go mierzalnym",
+        "„Czytać więcej” to nie cel. „Przeczytać 10 stron” już tak. Wieczorem musi być jasne, czy ci się udało."
+      ],
+      [
+        "Ustaw poprzeczkę nisko",
+        "Challenge musi być wykonalny także w twój najbardziej zajęty dzień. Poziom podniesiesz w kolejnym miesiącu."
+      ],
+      [
+        "Uwzględnij gorszy dzień",
+        "W aplikacji challenge jest zaliczony, gdy odhaczysz 26 z 30 dni. Jeden słabszy dzień cię nie wyklucza."
+      ],
+      [
+        "Jeden na miesiąc",
+        "Dwa nowe nawyki naraz to dużo trudniej niż jeden. Kolejny wylosuj w przyszłym miesiącu."
+      ]
+    ],
+    "faq_heading": "Pytania o generator challenge’y",
+    "faq": [
+      [
+        "Skąd pochodzą pomysły?",
+        "Z naszej biblioteki pomysłów, z challenge’ami od sportu przez finanse po kreatywność. Te same szablony znajdziesz w aplikacji."
+      ],
+      [
+        "Czy mogę losować tylko challenge’e sportowe?",
+        "Tak. Wybierz kategorię pod przyciskiem, a generator będzie losował tylko z niej."
+      ],
+      [
+        "A jeśli żaden pomysł mi się nie spodoba?",
+        "Losuj ponownie, ile razy chcesz. Albo przejrzyj bibliotekę pomysłów, gdzie każdy pomysł ma krótkie uzasadnienie."
+      ],
+      [
+        "Czy generator zapisuje coś o mnie?",
+        "Nie. Pomysł jest losowany w twojej przeglądarce. Nie ma plików cookie i nic o tobie nie jest zapisywane."
+      ],
+      [
+        "Jak wytrwać 30 dni?",
+        "Jednym odhaczeniem dziennie. W 12 Challenges zakładasz pomysł jako challenge i odhaczasz go każdego wieczoru. Aplikacja pokazuje, jak daleko już jesteś."
+      ]
+    ],
+    "final_heading": "Masz pomysł? Teraz pora wytrwać.",
+    "final_body": "12 Challenges zamienia twój pomysł w 30 dni do odhaczenia: jedno dotknięcie dziennie i gotowe. Zacznij za darmo, bez reklam i bez konta.",
+    "hint": "Nie chce ci się przeglądać? Generator challenge’y wylosuje ci pomysł.",
+    "hint_link": "Otwórz generator challenge’y",
+    "footer": "Generator challenge’y",
+    "breadcrumb_label": "Ścieżka nawigacji",
+    "live_label": "Wylosowany challenge",
+    "published": "2026-12-03"
+  },
+  "el": {
+    "title": "Γεννήτρια challenges: μια τυχαία ιδέα για 30 μέρες",
+    "description": "Δεν έχεις ιδέα για το επόμενο challenge σου; Η γεννήτρια τραβάει μία από τη βιβλιοθήκη ιδεών μας, και ανά κατηγορία αν θέλεις. Δωρεάν, χωρίς εγγραφή.",
+    "h1": "Γεννήτρια challenges: το επόμενο challenge σου, στην τύχη",
+    "name": "Γεννήτρια challenges",
+    "eyebrow": "Γεννήτρια challenges",
+    "lede": "Ένα κλικ, μία ιδέα. Εσύ αποφασίζεις αν θα γίνει το challenge σου για τις επόμενες 30 μέρες.",
+    "roll": "Τράβα ένα challenge",
+    "again": "Τράβα ξανά",
+    "filter_label": "Από ποια κατηγορία;",
+    "all": "Όλες",
+    "placeholder": "Εδώ θα εμφανιστεί το challenge σου.",
+    "start": "Ξεκίνα αυτό το challenge",
+    "error": "Οι ιδέες δεν μπορούν να φορτωθούν αυτή τη στιγμή. Θα τις βρεις όλες στη βιβλιοθήκη ιδεών.",
+    "noscript": "Η γεννήτρια χρειάζεται JavaScript. Θα βρεις όλες τις ιδέες και στη βιβλιοθήκη ιδεών.",
+    "count": "{n} ιδέες στην κληρωτίδα",
+    "how_heading": "Πώς λειτουργεί η γεννήτρια",
+    "steps": [
+      "Διάλεξε μια κατηγορία ή άφησέ τες όλες ανοιχτές.",
+      "Πάτα «Τράβα ένα challenge». Η γεννήτρια ανακατεύει για λίγο και σταματά σε μία ιδέα.",
+      "Αν σου ταιριάζει, γίνεται το challenge σου για τις επόμενες 30 μέρες. Αν όχι, απλώς τράβα ξανά."
+    ],
+    "why_heading": "Γιατί η τύχη βοηθά στο ξεκίνημα",
+    "why": [
+      "Η λίστα με τις καλές προθέσεις είναι συνήθως μεγάλη. Αυτό ακριβώς δυσκολεύει το ξεκίνημα: όποιος ζυγίζει είκοσι επιλογές, συχνά δεν ξεκινά καμία.",
+      "Η γεννήτρια σε γλιτώνει από αυτό το ζύγισμα. Το μόνο που μένει είναι να πεις ναι ή όχι. Κι αν στο τρίτο τράβηγμα καταλάβεις ότι κρυφά περιμένεις μια συγκεκριμένη κατηγορία, ξέρεις ήδη τι θέλεις πραγματικά."
+    ],
+    "tips_heading": "Από την ιδέα στο challenge",
+    "tips": [
+      [
+        "Κάν’ το μετρήσιμο",
+        "«Θα διαβάζω περισσότερο» δεν είναι στόχος. «Διάβασα 10 σελίδες» είναι. Το βράδυ πρέπει να είναι σαφές αν τα κατάφερες."
+      ],
+      [
+        "Βάλε τον πήχη χαμηλά",
+        "Το challenge πρέπει να βγαίνει και την πιο γεμάτη σου μέρα. Τον επόμενο μήνα μπορείς να το ανεβάσεις."
+      ],
+      [
+        "Υπολόγισε μια κακή μέρα",
+        "Στην εφαρμογή ένα challenge θεωρείται επιτυχημένο όταν τσεκάρεις 26 από τις 30 μέρες. Μια κακή μέρα δεν σε βγάζει εκτός."
+      ],
+      [
+        "Ένα τον μήνα",
+        "Δύο νέες συνήθειες μαζί είναι πολύ πιο δύσκολες από μία. Τράβα την επόμενη τον άλλο μήνα."
+      ]
+    ],
+    "faq_heading": "Ερωτήσεις για τη γεννήτρια challenges",
+    "faq": [
+      [
+        "Από πού προέρχονται οι ιδέες;",
+        "Από τη βιβλιοθήκη ιδεών μας, με challenges από τον αθλητισμό μέχρι τα οικονομικά και τη δημιουργικότητα. Τα ίδια πρότυπα θα τα βρεις και στην εφαρμογή."
+      ],
+      [
+        "Μπορώ να τραβήξω μόνο αθλητικά challenges;",
+        "Ναι. Διάλεξε μια κατηγορία κάτω από το κουμπί και η γεννήτρια θα τραβάει μόνο από αυτήν."
+      ],
+      [
+        "Κι αν δεν μου αρέσει καμία ιδέα;",
+        "Τράβα ξανά, όσες φορές θέλεις. Ή ρίξε μια ματιά στη βιβλιοθήκη ιδεών, όπου κάθε ιδέα έχει μια σύντομη εξήγηση."
+      ],
+      [
+        "Αποθηκεύει η γεννήτρια κάτι για μένα;",
+        "Όχι. Η ιδέα τραβιέται στον browser σου. Δεν υπάρχουν cookies και δεν αποθηκεύεται τίποτα για σένα."
+      ],
+      [
+        "Πώς θα αντέξω 30 μέρες;",
+        "Με ένα τσεκάρισμα τη μέρα. Στο 12 Challenges φτιάχνεις την ιδέα ως challenge και την τσεκάρεις κάθε βράδυ. Η εφαρμογή σού δείχνει πόσο έχεις προχωρήσει."
+      ]
+    ],
+    "final_heading": "Βρήκες την ιδέα σου; Τώρα μένει να την κρατήσεις.",
+    "final_body": "Το 12 Challenges κάνει την ιδέα σου 30 μέρες για τσεκάρισμα: ένα άγγιγμα τη μέρα και τέλος. Ξεκίνα δωρεάν, χωρίς διαφημίσεις, χωρίς λογαριασμό.",
+    "hint": "Δεν έχεις όρεξη να ψάξεις; Η γεννήτρια challenges σού τραβάει μια ιδέα στην τύχη.",
+    "hint_link": "Άνοιξε τη γεννήτρια challenges",
+    "footer": "Γεννήτρια challenges",
+    "breadcrumb_label": "Διαδρομή πλοήγησης",
+    "live_label": "Challenge που τραβήχτηκε",
+    "published": "2026-12-03"
+  }
+}

@@ -84,6 +84,17 @@ challenge-ideas:
   pl: /pl/pomysly-na-challenge/
   el: /el/idees-challenge/
 
+challenge-generator:
+  de: /challenge-generator.html
+  en: /en/challenge-generator.html
+  es: /es/generador-de-challenges.html
+  fr: /fr/generateur-de-challenges.html
+  pt: /pt/gerador-de-challenges.html
+  it: /it/generatore-di-challenge.html
+  tr: /tr/challenge-uretici.html
+  pl: /pl/generator-challenge.html
+  el: /el/gennitria-challenge.html
+
 resolutions:
   de: /neujahrsvorsaetze.html
   en: /en/new-years-resolutions.html

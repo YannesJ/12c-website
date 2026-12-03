@@ -7,6 +7,7 @@ de:
   story: Story
   method: Methode
   challenge_ideas: Challenge-Ideen
+  challenge_generator: "Generator"
   resolutions: Neujahrsvorsätze
   winter_arc: Winter Arc
   privacy: Datenschutz
@@ -30,6 +31,7 @@ en:
   story: Story
   method: Method
   challenge_ideas: Challenge ideas
+  challenge_generator: "Generator"
   resolutions: Resolutions
   winter_arc: Winter Arc
   privacy: Privacy
@@ -51,6 +53,7 @@ es:
   story: Historia
   method: Método
   challenge_ideas: Ideas de challenges
+  challenge_generator: "Generador"
   resolutions: Propósitos
   winter_arc: Winter Arc
   privacy: Privacidad
@@ -72,6 +75,7 @@ fr:
   story: Histoire
   method: Méthode
   challenge_ideas: Idées de challenges
+  challenge_generator: "Générateur"
   resolutions: Résolutions
   winter_arc: Winter Arc
   privacy: Confidentialité
@@ -93,6 +97,7 @@ pt:
   story: Story
   method: Método
   challenge_ideas: Ideias de challenges
+  challenge_generator: "Gerador"
   resolutions: Resoluções
   winter_arc: Winter Arc
   privacy: Privacidade
@@ -114,6 +119,7 @@ it:
   story: Storia
   method: Metodo
   challenge_ideas: Idee per le challenge
+  challenge_generator: "Generatore"
   resolutions: Buoni propositi
   winter_arc: Winter Arc
   privacy: Privacy
@@ -135,6 +141,7 @@ tr:
   story: Hikâye
   method: Yöntem
   challenge_ideas: Challenge fikirleri
+  challenge_generator: "Üretici"
   resolutions: Yılbaşı kararları
   winter_arc: Winter Arc
   privacy: Gizlilik
@@ -156,6 +163,7 @@ pl:
   story: Historia
   method: Metoda
   challenge_ideas: Pomysły na challenge
+  challenge_generator: "Generator"
   resolutions: Postanowienia
   winter_arc: Winter Arc
   privacy: Prywatność
@@ -177,6 +185,7 @@ el:
   story: Ιστορία
   method: Μέθοδος
   challenge_ideas: Ιδέες για challenges
+  challenge_generator: "Γεννήτρια"
   resolutions: Αποφάσεις
   winter_arc: Winter Arc
   privacy: Απόρρητο

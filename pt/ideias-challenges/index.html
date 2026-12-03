@@ -162,6 +162,8 @@ og_locale: pt_PT
             <img src="/assets/appstore-badge.svg" alt="Descarregar 12 Challenges na App Store" />
           </a>
         </div>
+        {% assign gen = site.data.challenge_generator[page.lang] %}
+        <p class="ideas-generator-hint">{{ gen.hint }} <a href="{{ site.data.pages['challenge-generator'][page.lang] | relative_url }}">{{ gen.hint_link }} →</a></p>
         <nav class="idea-nav" aria-label="Categorias">
           <a href="#desporto" style="--cat:#FF3B30">Desporto</a>
           <a href="#saude" style="--cat:#30B0C7">Saúde</a>

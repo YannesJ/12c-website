@@ -1,0 +1,216 @@
+{% assign g = site.data.challenge_generator[page.lang] %}
+{% assign ideas_url = site.data.pages['challenge-ideas'][page.lang] | relative_url %}
+<main class="legal gen-page">
+  <div class="container">
+    <article lang="{{ page.lang }}">
+      <nav class="pullup-breadcrumb" aria-label="{{ g.breadcrumb_label | escape }}">
+        <a href="{{ site.data.pages.home[page.lang] | relative_url }}">12 Challenges</a><span aria-hidden="true">/</span><span aria-current="page">{{ g.name | escape }}</span>
+      </nav>
+
+      <div class="gen-top">
+      <header class="gen-hero">
+        <span class="eyebrow">{{ g.eyebrow | escape }}</span>
+        <h1>{{ g.h1 | escape }}</h1>
+        <p class="lede">{{ g.lede | escape }}</p>
+      </header>
+
+      <section class="gen-tool" data-generator data-hide-floating-cta data-ideas-url="{{ ideas_url }}" data-count="{{ g.count | escape }}" data-error="{{ g.error | escape }}" data-again="{{ g.again | escape }}">
+        <div class="template-card gen-card" data-gen-card aria-live="polite" aria-label="{{ g.live_label | escape }}">
+          <div class="category" data-gen-cat hidden></div>
+          <div class="example" data-gen-title>{{ g.placeholder | escape }}</div>
+          <p class="why" data-gen-why hidden></p>
+        </div>
+
+        <div class="gen-actions">
+          <button type="button" class="gen-roll" data-gen-roll disabled>{{ g.roll | escape }}</button>
+          <a class="gen-start" data-gen-start href="{% include appstore-url.html %}" hidden>{{ g.start | escape }}</a>
+        </div>
+        <p class="gen-count" data-gen-count></p>
+        <p class="gen-filter-label" id="gen-filter-label" hidden>{{ g.filter_label | escape }}</p>
+        <div class="gen-filters" role="group" aria-labelledby="gen-filter-label" data-gen-filters data-all="{{ g.all | escape }}" hidden></div>
+        <noscript><p class="gen-noscript">{{ g.noscript | escape }} <a href="{{ ideas_url }}">{{ site.data.strings[page.lang].challenge_ideas }} →</a></p></noscript>
+      </section>
+      </div>
+
+      <section class="pullup-section" aria-labelledby="gen-how">
+        <h2 id="gen-how">{{ g.how_heading | escape }}</h2>
+        <ol class="gen-steps">
+          {% for step in g.steps %}<li>{{ step | escape }}</li>{% endfor %}
+        </ol>
+      </section>
+
+      <section class="pullup-section" aria-labelledby="gen-why">
+        <h2 id="gen-why">{{ g.why_heading | escape }}</h2>
+        {% for para in g.why %}<p class="gen-prose">{{ para | escape }}</p>{% endfor %}
+      </section>
+
+      <section class="pullup-section" aria-labelledby="gen-tips">
+        <h2 id="gen-tips">{{ g.tips_heading | escape }}</h2>
+        <div class="pullup-benefits gen-tips">
+          {% for tip in g.tips %}<div><h3>{{ tip[0] | escape }}</h3><p>{{ tip[1] | escape }}</p></div>{% endfor %}
+        </div>
+      </section>
+
+      <section class="pullup-section gen-faq" aria-labelledby="gen-faq">
+        <h2 id="gen-faq">{{ g.faq_heading | escape }}</h2>
+        <div class="faq">
+          {% for item in g.faq %}
+          <details>
+            <summary>{{ item[0] | escape }}</summary>
+            <p>{{ item[1] | escape }}</p>
+          </details>
+          {% endfor %}
+        </div>
+      </section>
+    </article>
+
+    <div class="cta-final"><span class="eyebrow">12 Challenges</span><h2>{{ g.final_heading | escape }}</h2><p>{{ g.final_body | escape }}</p><div class="badge-cta">{% include pullup-appstore-badge.html %}{% include watch-qr-trigger.html %}</div></div>
+    <div class="floating-cta">{% include pullup-appstore-badge.html %}</div>
+    {% include watch-qr-dialog.html %}
+  </div>
+</main>
+
+<script>
+  (function () {
+    // Die Ideen kommen direkt von der Ideen-Seite derselben Sprache. So gibt es nur eine
+    // Quelle: Neue Ideen erscheinen hier automatisch, ohne zweite Liste zu pflegen.
+    var tool = document.querySelector('[data-generator]');
+    if (!tool || !window.fetch || !window.DOMParser) return;
+
+    var card = tool.querySelector('[data-gen-card]');
+    var catEl = tool.querySelector('[data-gen-cat]');
+    var titleEl = tool.querySelector('[data-gen-title]');
+    var whyEl = tool.querySelector('[data-gen-why]');
+    var startEl = tool.querySelector('[data-gen-start]');
+    var rollBtn = tool.querySelector('[data-gen-roll]');
+    var countEl = tool.querySelector('[data-gen-count]');
+    var filtersEl = tool.querySelector('[data-gen-filters]');
+    var ideasUrl = tool.getAttribute('data-ideas-url');
+    var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    var ideas = [];
+    var active = 'all';
+    var last = null;
+    var rolling = false;
+
+    function pool() {
+      return active === 'all' ? ideas : ideas.filter(function (i) { return i.cat === active; });
+    }
+
+    function pick(exclude) {
+      var list = pool();
+      if (list.length > 1 && exclude) list = list.filter(function (i) { return i !== exclude; });
+      return list[Math.floor(Math.random() * list.length)];
+    }
+
+    function show(idea, final) {
+      card.style.setProperty('--cat', idea.color);
+      catEl.textContent = idea.catName;
+      catEl.hidden = false;
+      titleEl.textContent = idea.title;
+      whyEl.textContent = final ? idea.why : '';
+      whyEl.hidden = !final;
+      if (final) startEl.hidden = false;
+    }
+
+    function updateCount() {
+      countEl.textContent = tool.getAttribute('data-count').replace('{n}', pool().length);
+    }
+
+    function roll() {
+      if (rolling || !ideas.length) return;
+      var target = pick(last);
+      last = target;
+      if (reduceMotion) { show(target, true); return; }
+      rolling = true;
+      card.setAttribute('aria-busy', 'true');
+      card.classList.add('is-rolling');
+      var delays = [55, 55, 60, 65, 75, 90, 110, 140, 180, 230];
+      var shown = null;
+      var step = 0;
+      (function next() {
+        if (step < delays.length) {
+          shown = pick(shown);
+          show(shown, false);
+          setTimeout(next, delays[step++]);
+          return;
+        }
+        show(target, true);
+        card.classList.remove('is-rolling');
+        card.removeAttribute('aria-busy');
+        rolling = false;
+        rollBtn.textContent = tool.getAttribute('data-again');
+      })();
+    }
+
+    function buildFilters(categories) {
+      var all = document.createElement('button');
+      all.type = 'button';
+      all.textContent = filtersEl.getAttribute('data-all');
+      all.setAttribute('aria-pressed', 'true');
+      all.dataset.cat = 'all';
+      filtersEl.appendChild(all);
+      categories.forEach(function (c) {
+        var b = document.createElement('button');
+        b.type = 'button';
+        b.textContent = c.name;
+        b.style.setProperty('--cat', c.color);
+        b.setAttribute('aria-pressed', 'false');
+        b.dataset.cat = c.id;
+        filtersEl.appendChild(b);
+      });
+      filtersEl.addEventListener('click', function (e) {
+        var b = e.target.closest('button');
+        if (!b || rolling) return;
+        active = b.dataset.cat;
+        filtersEl.querySelectorAll('button').forEach(function (x) {
+          x.setAttribute('aria-pressed', x === b ? 'true' : 'false');
+        });
+        updateCount();
+      });
+      filtersEl.hidden = false;
+      tool.querySelector('#gen-filter-label').hidden = false;
+    }
+
+    fetch(ideasUrl)
+      .then(function (r) { if (!r.ok) throw new Error(r.status); return r.text(); })
+      .then(function (html) {
+        var doc = new DOMParser().parseFromString(html, 'text/html');
+        var categories = [];
+        doc.querySelectorAll('.idea-section').forEach(function (section) {
+          var eyebrow = section.querySelector('.eyebrow');
+          var color = (eyebrow && eyebrow.style.color) || '';
+          var name = eyebrow ? eyebrow.textContent.trim() : section.id;
+          var cards = section.querySelectorAll('.template-card');
+          if (!cards.length) return;
+          categories.push({ id: section.id, name: name, color: color });
+          cards.forEach(function (c) {
+            var t = c.querySelector('.example');
+            var w = c.querySelector('.why');
+            if (!t) return;
+            ideas.push({
+              cat: section.id,
+              catName: name,
+              color: c.style.getPropertyValue('--cat') || color,
+              title: t.textContent.trim(),
+              why: w ? w.textContent.trim() : ''
+            });
+          });
+        });
+        if (!ideas.length) throw new Error('empty');
+        buildFilters(categories);
+        updateCount();
+        rollBtn.disabled = false;
+        rollBtn.addEventListener('click', roll);
+      })
+      .catch(function () {
+        titleEl.textContent = tool.getAttribute('data-error');
+        var link = document.createElement('a');
+        link.href = ideasUrl;
+        link.textContent = '{{ site.data.strings[page.lang].challenge_ideas }} →';
+        whyEl.textContent = '';
+        whyEl.appendChild(link);
+        whyEl.hidden = false;
+      });
+  })();
+</script>

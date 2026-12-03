@@ -2047,8 +2047,11 @@ footer.site .footer-bottom {
   letter-spacing: 0.02em;
 }
 
-footer.site .footer-line {
-  font-size: var(--fs-xs);
+/* Pflichtangaben ganz unten: bewusst klein und zurückhaltend. */
+footer.site .footer-line,
+footer.site .footer-bottom .trademark-note {
+  font-size: 0.6875rem;
+  opacity: 0.75;
 }
 
 footer.site .footer-line span {
@@ -2063,6 +2066,16 @@ footer.site .footer-bottom .trademark-note {
   footer.site .footer-grid {
     grid-template-columns: 1fr;
     gap: 24px;
+  }
+
+  /* Spalten so breit wie ihr Inhalt, aber schrumpfbar: Ein zu langer
+     Linktext bricht dann um, statt die Seite breiter zu machen. */
+  footer.site .footer-col-discover {
+    grid-template-columns: repeat(2, minmax(0, max-content));
+  }
+
+  footer.site .footer-col a {
+    overflow-wrap: anywhere;
   }
 
   /* Rechtliches als eine Zeile statt einer weiteren Spalte. */
@@ -3256,4 +3269,78 @@ hr.lang-divider {
   .pullup-ladder-rounds { gap: 8px; }
   .pullup-ladder-rounds > div { padding-right: 8px; padding-left: 8px; overflow-wrap: break-word; }
   .pullup-app > img { width: 190px; justify-self: center; }
+}
+
+/* Challenge-Generator */
+.gen-page h1, .gen-page h2 { hyphens: none; overflow-wrap: break-word; text-wrap: balance; }
+.gen-page h1 { font-size: clamp(1.875rem, 3.6vw, 3rem); }
+/* Werkzeug und Einleitung nebeneinander, damit der Knopf ohne Scrollen sichtbar ist. */
+.gen-top { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); gap: 48px; align-items: start; padding-bottom: 44px; border-bottom: 1px solid var(--border); }
+.gen-hero .lede { margin-top: 16px; }
+.gen-tool { min-width: 0; }
+.gen-filter-label { margin-top: 28px; font-family: var(--font-mono); font-size: var(--fs-xs); text-transform: uppercase; letter-spacing: 0.08em; color: var(--text-secondary); margin-bottom: 12px; }
+.gen-filter-label[hidden], .gen-filters[hidden] { display: none; }
+.gen-filters { display: flex; flex-wrap: wrap; gap: 8px; }
+.gen-filters button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 14px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-pill);
+  background: none;
+  color: var(--text-secondary);
+  font-family: var(--font-mono);
+  font-size: var(--fs-xs);
+  letter-spacing: 0.04em;
+  cursor: pointer;
+  transition: color 0.15s ease, border-color 0.15s ease, background 0.15s ease;
+}
+.gen-filters button[style]::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--cat); flex-shrink: 0; }
+.gen-filters button:hover { color: var(--text-display); border-color: var(--border-visible); }
+.gen-filters button[aria-pressed="true"] { color: var(--text-display); border-color: var(--cat, var(--accent)); background: var(--surface-raised); }
+.gen-card { min-height: 190px; display: flex; flex-direction: column; justify-content: center; }
+.gen-card .example { font-family: var(--font-body); font-weight: 600; font-size: clamp(1.35rem, 3vw, 1.75rem); line-height: 1.25; }
+.gen-card .why { margin-top: 12px; color: var(--text-secondary); }
+.gen-card.is-rolling .example { opacity: 0.75; }
+.gen-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 20px; }
+.gen-start {
+  padding: 12px 24px;
+  border: 1px solid var(--border-visible);
+  border-radius: var(--radius-pill);
+  color: var(--text-display);
+  font-weight: 600;
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+.gen-start:hover { text-decoration: none; border-color: var(--accent); background: var(--accent-subtle); }
+.gen-start[hidden] { display: none; }
+.gen-roll {
+  padding: 13px 26px;
+  border: 0;
+  border-radius: var(--radius-pill);
+  background: var(--accent);
+  color: #04130a;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  transition: filter 0.15s ease, transform 0.1s ease;
+}
+.gen-roll:hover { filter: brightness(1.08); }
+.gen-roll:active { transform: scale(0.98); }
+.gen-roll:disabled { opacity: 0.5; cursor: default; }
+.gen-count { margin-top: 12px; font-family: var(--font-mono); font-size: var(--fs-xs); color: var(--text-secondary); }
+.gen-noscript { margin-top: 16px; color: var(--text-secondary); }
+.gen-steps { padding-left: 1.3em; max-width: 68ch; }
+.gen-steps li + li { margin-top: 8px; }
+.gen-prose { max-width: 68ch; }
+.gen-prose + .gen-prose { margin-top: 14px; }
+.gen-tips { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.gen-faq .faq { max-width: 68ch; }
+.ideas-generator-hint { margin-top: 18px; font-size: var(--fs-md); color: var(--text-secondary); }
+@media (max-width: 900px) {
+  .gen-top { grid-template-columns: 1fr; gap: 24px; }
+}
+@media (max-width: 720px) {
+  .gen-tips { grid-template-columns: 1fr; }
+  .gen-hero .lede { font-size: var(--fs-md); }
 }

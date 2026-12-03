@@ -16,6 +16,7 @@
         {% if site.data.pages['apple-watch'][page.lang] %}<a href="{{ site.data.pages['apple-watch'][page.lang] | relative_url }}">Apple Watch</a>{% endif %}
         {% if site.data.pages.story[page.lang] %}<a href="{{ site.data.pages.story[page.lang] | relative_url }}">{{ t.story }}</a>{% endif %}
         {% if site.data.pages['challenge-ideas'][page.lang] %}<a href="{{ site.data.pages['challenge-ideas'][page.lang] | relative_url }}">{{ t.challenge_ideas }}</a>{% endif %}
+        {% if site.data.pages['challenge-generator'][page.lang] %}<a href="{{ site.data.pages['challenge-generator'][page.lang] | relative_url }}">{{ t.challenge_generator }}</a>{% endif %}
         {% if site.data.pages.method[page.lang] %}<a href="{{ site.data.pages.method[page.lang] | relative_url }}">{{ t.method }}</a>{% endif %}
         {% if site.data.pages.resolutions[page.lang] %}<a href="{{ site.data.pages.resolutions[page.lang] | relative_url }}">{{ t.resolutions }}</a>{% endif %}
         {% if site.data.pages['winter-arc'][page.lang] %}<a href="{{ site.data.pages['winter-arc'][page.lang] | relative_url }}">{{ t.winter_arc }}</a>{% endif %}
@@ -114,7 +115,8 @@
     var floatingCta = document.querySelector('.floating-cta');
     if (!floatingCta) return;
 
-    var badges = document.querySelectorAll('.badge-cta');
+    // Auch Bereiche mit eigenem Hauptknopf (Generator) verdecken lassen wir nicht.
+    var badges = document.querySelectorAll('.badge-cta, [data-hide-floating-cta]');
     if (!badges.length) {
       // Keine inline-CTA auf dieser Seite (z. B. Unterseiten): kein Duplikat-Risiko.
       floatingCta.classList.add('is-visible');
